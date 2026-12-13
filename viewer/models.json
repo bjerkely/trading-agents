@@ -1,0 +1,59 @@
+{
+  "provider": {
+    "type": "openai_compatible",
+    "base_url": "https://ollama.com/v1"
+  },
+  "profiles": {
+    "quality": {
+      "label": "Quality (default)",
+      "quick": "gpt-oss:120b",
+      "deep": "deepseek-v4-pro:0813",
+      "rationale": "gpt-oss:120b: verified tool-calls, fastest analyst loop, proven in live runs; deepseek-v4-pro: strongest reasoning with clean short-form output for the two managers."
+    },
+    "reasoning": {
+      "label": "Reasoning-heavy",
+      "quick": "deepseek-v4-pro:0813",
+      "deep": "kimi-k3",
+      "rationale": "maximum deliberation - heavy reasoning models everywhere; expect several minutes per run (kimi-k3 ~12s+ on trivial prompts alone)."
+    },
+    "balanced": {
+      "label": "Balanced",
+      "quick": "deepseek-v4.1-flash:1017",
+      "deep": "deepseek-v4-pro:0813",
+      "rationale": "fast verified-tools model for the 10-analysis roles, same top reasoning model for the managers."
+    }
+  },
+  "verified": {
+    "checked": "2026-10-30",
+    "method": "viewer/probe_models.py: OpenAI-style tool_call emission with valid args + reasoning-content check; probe details in viewer/cache/probe.json",
+    "candidates_all_pass_tools": [
+      "gpt-oss:120b",
+      "deepseek-v4-pro:0813",
+      "deepseek-v4.1-flash:1017",
+      "deepseek-v4.1-flash",
+      "kimi-k3",
+      "mistral-large-4",
+      "minimax-m3.1-flash",
+      "minimax-m3",
+      "nemotron-3-ultra"
+    ],
+    "excluded": {
+      "glm-5.3": "no text content returned within 2000 tokens on a trivial prompt (reasoning-only leakage) - unsafe for manager roles"
+    }
+  },
+  "council": {
+    "label": "SA Council (reasoning)",
+    "analyst": "deepseek-v4-pro:0813",
+    "chair": "kimi-k3",
+    "rationale": "Best reasoning models: deepseek-v4-pro for all five councilors, kimi-k3 for the chair. No quiet fallback to quick models."
+  },
+  "fundamental": {
+    "label": "EP AI research (OpenAI reasoning)",
+    "model": "gpt-oss:120b",
+    "fallback": "deepseek-v4-pro:0813",
+    "temperature": 0,
+    "max_tokens": 12000,
+    "timeout_seconds": 600,
+    "rationale": "OpenAI gpt-oss reasoning model via Ollama for deep fundamental synthesis and ranking."
+  }
+}

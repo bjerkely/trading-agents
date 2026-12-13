@@ -1,0 +1,42 @@
+{
+  "name": "industries-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Synthetic equal-weight industry indexes built from Finviz sector watchlists, with a tile-chart dashboard.",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "api": "tsx src/server/index.ts",
+    "build": "tsc --noEmit && npm run build:ttm && npm run build:ravi && npm run build:cammotrader && npm run build:alert-masks && vite build",
+    "start": "tsx src/server/index.ts",
+    "refresh": "tsx scripts/refresh.ts",
+    "fetch": "tsx scripts/fetch-prices.ts",
+    "fetch:fundamentals": "tsx scripts/fetch-fundamentals.ts",
+    "fetch:sector": "tsx scripts/fetch-sector.ts",
+    "build:index": "tsx scripts/build-indexes.ts",
+    "build:signals": "tsx scripts/build-signals.ts",
+    "build:ttm-signals": "tsx scripts/build-ttm-signals.ts",
+    "build:watchlist": "tsx scripts/parse-watchlist.ts",
+    "build:alert-masks": "esbuild src/shared/alert-masks.ts --bundle --format=iife --global-name=ChartAlerts --outfile=../viewer/static/chart-alerts.js",
+    "build:ttm": "esbuild src/shared/ttm-squeeze.ts --bundle --format=iife --global-name=ChartTtm --outfile=../viewer/static/chart-ttm.js",
+    "build:ravi": "esbuild src/shared/ravi-bundle.ts --bundle --format=iife --global-name=ChartRavi --outfile=../viewer/static/chart-ravi.js",
+    "build:cammotrader": "esbuild src/shared/cammotrader-bundle.ts --bundle --format=iife --global-name=ChartCammotrader --outfile=../viewer/static/chart-cammotrader.js",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "build:intraday-signals": "tsx scripts/build-intraday-signals.ts"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

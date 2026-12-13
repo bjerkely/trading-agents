@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Trading Agents</title>
+  <script>
+    document.documentElement.dataset.theme =
+      localStorage.getItem("rea-theme") === "light" ? "light" : "dark";
+  </script>
+  <link rel="stylesheet" href="/static/style.css?v=20261212a"/>
+</head>
+<body>
+<header>
+  <span class="logo">Trading <span class="thin">Agents</span></span>
+  <span id="session-banner" class="badge warn" hidden></span>
+  <nav>
+    <button data-view="sa" class="navbtn" id="nav-sa">SA</button>
+    <button data-view="runs" class="navbtn" id="nav-runs">Stock analysis</button>
+    <button data-view="industries" class="navbtn" id="nav-industries">Industries</button>
+    <button data-view="themes" class="navbtn" id="nav-themes">Themes</button>
+    <button data-view="stocks" class="navbtn" id="nav-stocks">Stocks</button>
+    <button data-view="sugarbabies" class="navbtn" id="nav-sugarbabies">Sugar Babies</button>
+    <button data-view="watchlists" class="navbtn active" id="nav-watchlists">Watchlists</button>
+    <button data-view="news" class="navbtn" id="nav-news">News</button>
+    <button data-view="screener" class="navbtn" id="nav-screener">Screener</button>
+    <button data-view="journal" class="navbtn" id="nav-journal">Journal</button>
+    <button data-view="admin" class="navbtn" id="nav-admin" hidden>Admin</button>
+    <button id="data-refresh" class="navbtn accent" type="button" hidden>Refresh data</button>
+    <span id="data-refresh-when" class="nav-when" hidden></span>
+    <button id="theme-toggle" class="navbtn theme-toggle" type="button"
+            title="Switch to light mode" aria-label="Switch to light mode">☀ Light</button>
+    <span id="online-chip" class="chip plain presence" hidden></span>
+    <span id="live-chip" class="chip plain" hidden></span>
+    <span id="usage-chip" class="chip plain" hidden></span>
+    <span id="user-info" class="chip plain"></span>
+    <button id="logout-btn" class="navbtn" hidden>logout</button>
+  </nav>
+</header>
+
+<main id="view-sa" class="view" hidden>
+  <div class="sa-page">
+    <header class="sa-head">
+      <div>
+        <div class="sa-eyebrow" id="sa-eyebrow">Situational Awareness · US market</div>
+        <h1 id="sa-title">Swing horizon · 3–5 days</h1>
+        <p id="sa-subtitle" class="src">Building a market assessment from US stock breadth and index structure…</p>
+      </div>
+      <div class="sa-head-actions">
+        <div class="sa-date" id="sa-head-date">
+          <label><span>As of</span><input id="sa-date" type="date" /></label>
+          <button id="sa-latest" class="sa-latest" type="button" hidden>Latest</button>
+          <span id="sa-session" class="src"></span>
+          <span id="sa-freshness" class="freshness-badge" hidden></span>
+        </div>
+        <button id="sa-refresh" class="navbtn accent" type="button">Refresh</button>
+      </div>
+    </header>
+    <div id="sa-eg-panel" class="sa-eg-panel">
+      <div id="sa-content" class="sa-content">
+        <div class="sa-loading"><span class="spinner"></span> Building market assessment…</div>
+      </div>
+      <section class="sa-council" id="sa-council-section">
+        <header class="sa-council-head">
+          <div>
+            <div class="sa-eyebrow">AI Council · reasoning models</div>
+            <h2>Start the council</h2>
+            <p class="src">Five deep-reasoning councilors debate the SA snapshot; the chair synthesizes a 3–5 day verdict.</p>
+          </div>
+          <div class="sa-council-actions">
+            <span id="sa-council-model" class="src"></span>
+            <span id="sa-council-quota" class="sa-council-quota"></span>
+            <button id="sa-council-run" class="navbtn accent" type="button" disabled>Start AI Council</button>
+          </div>
+        </header>
+        <div id="sa-council-status" class="sa-council-status">Load the SA snapshot to enable the council.</div>
+        <div id="sa-council-result" class="sa-council-result"></div>
+      </section>
+      <section class="sa-council sa-history" id="sa-history-section">
+        <header class="sa-council-head">
+          <div>
+            <div class="sa-eyebrow">Saved runs · shared with every user</div>
+            <h2>History</h2>
+            <p class="src">Rules snapshots and council runs are archived as JSON and Markdown. Open any session to rebuild its read.</p>
+          </div>
+          <div class="sa-council-actions">
+            <button id="sa-history-refresh" class="navbtn" type="button">Refresh history</button>
+          </div>
+        </header>
+        <div id="sa-history-list" class="sa-history-list">
+          <div class="sa-muted">Loading saved runs…</div>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<main id="view-runs" class="view" hidden>
+  <aside id="run-list">
+    <div class="side-top">
+      <span id="job-chip" class="chip" hidden>job running…</span>
+      <button id="new-run-link" class="ghost">＋ New analysis…</button>
+    </div>
+    <div class="side-head">
+      <h3>Runs</h3>
+      <div class="side-tools">
+        <div class="scope" role="group" aria-label="run filter">
+          <button id="scope-all" class="scopebtn active">All</button>
+          <button id="scope-mine" class="scopebtn">Mine</button>
+        </div>
+        <button id="refresh-btn" title="rescan">↻</button>
+      </div>
+    </div>
+    <div id="run-items" class="run-items"></div>
+  </aside>
+  <section id="run-main">
+    <div id="run-empty" class="empty">Select a run on the left.</div>
+    <div id="run-detail" hidden>
+      <div class="run-head">
+        <h2 id="run-title"></h2>
+        <span id="run-rating" class="rating"></span>
+        <span id="run-owner" class="chip plain" hidden></span>
+        <a id="tv-btn" class="navbtn accent" target="_blank" rel="noopener"
+           href="#" hidden>📈 TradingView</a>
+        <span id="tv-indicators" class="src" hidden></span>
+      </div>
+      <div id="run-performance" class="run-performance" hidden></div>
+      <div id="run-subtabs" class="subtabs"></div>
+      <div id="run-content" class="content"></div>
+    </div>
+  </section>
+</main>
+
+<main id="view-industries" class="view" hidden>
+  <iframe id="industries-frame" title="Industry dashboard" src="about:blank"></iframe>
+</main>
+
+<main id="view-themes" class="view" hidden>
+  <iframe id="themes-frame" title="Theme dashboard" src="about:blank"></iframe>
+</main>
+
+<main id="view-stocks" class="view" hidden>
+  <nav id="stocks-jump" class="stocks-jump" aria-label="Jump to alert table" hidden>
+    <div class="stocks-jump-head">Alert tables</div>
+    <div id="stocks-jump-rows" class="stocks-jump-rows"></div>
+  </nav>
+  <div class="stocks-page">
+    <header class="stocks-head">
+      <div>
+        <h2 id="stocks-title">Stocks</h2>
+        <p class="src" id="stocks-subtitle">Universe breadth, signals and relative strength.</p>
+      </div>
+      <div class="stocks-filters">
+        <label>Search
+          <input id="stocks-search" type="search" placeholder="Symbol or industry"/>
+        </label>
+        <label>Sector
+          <select id="stocks-sector"><option value="">All sectors</option></select>
+        </label>
+        <label class="stocks-timeframe-field" id="stocks-timeframe-field">
+          <span class="stocks-timeframe-label">Timeframe</span>
+          <select id="stocks-timeframe">
+            <option value="daily">Daily</option>
+            <option value="weekly">Weekly</option>
+          </select>
+        </label>
+        <span id="stocks-count" class="src"></span>
+        <span id="stocks-freshness" class="freshness-badge" hidden></span>
+        <div class="stocks-view-toggle" role="group" aria-label="Stocks view">
+          <button type="button" class="active" data-stocks-view="list">List</button>
+          <button type="button" data-stocks-view="charts">Charts</button>
+        </div>
+      </div>
+    </header>
+    <div class="subtabs stocks-tabs" id="stocks-tabs" role="tablist" aria-label="Stock signal families">
+      <button class="ptab sttab active" data-stocktab="dashboard" role="tab"
+              aria-selected="true">Dashboard</button>
+      <button class="ptab sttab" data-stocktab="twenty" role="tab">20% Study</button>
+      <span class="stocks-tab-sep" aria-hidden="true"></span>
+      <button class="ptab sttab" data-stocktab="roc" role="tab">ROC</button>
+      <button class="ptab sttab" data-stocktab="pocket" role="tab">Pocket Pivot</button>
+      <button class="ptab sttab" data-stocktab="rs" role="tab">RS</button>
+      <button class="ptab sttab" data-stocktab="macd" role="tab">MACD</button>
+    </div>
+    <div id="stocks-list-panel">
+      <div id="stocks-status" class="stocks-status"></div>
+      <div id="stocks-results" class="stocks-results"></div>
+    </div>
+    <div id="stocks-charts-panel" hidden>
+      <div class="stocks-chart-toolbar">
+        <div class="screen-layout-wrap" id="stocks-layout-wrap">
+          <button type="button" id="stocks-layout-btn"
+                  class="navbtn screen-layout-btn"
+                  aria-haspopup="menu" aria-expanded="false"
+                  title="Choose how the Stocks charts are arranged">
+            Layout: 2-up ▾
+          </button>
+          <div id="stocks-layout-menu" class="screen-menu screen-layout-menu"
+               role="menu" hidden>
+            <button type="button" role="menuitemradio" aria-checked="true"
+                    data-stocks-layout="pair">
+              <span>2-up</span>
+              <small>Two tickers per row · chart interval</small>
+            </button>
+            <button type="button" role="menuitemradio" aria-checked="false"
+                    data-stocks-layout="dual">
+              <span>D/1H</span>
+              <small>One ticker per row · daily + hourly</small>
+            </button>
+          </div>
+        </div>
+        <label class="screen-range">Range
+          <select id="stocks-chart-tf">
+            <option value="1M">1M</option>
+            <option value="3M">3M</option>
+            <option value="6M">6M</option>
+            <option value="1Y" selected>1Y</option>
+          </select>
+        </label>
+        <div id="stocks-chart-intervals" class="screen-interval"
+             role="group" aria-label="Chart interval"></div>
+        <div id="stocks-chart-options" class="stocks-chart-options"></div>
+      </div>
+      <div id="stocks-charts-status" class="stocks-status"></div>
+      <div id="stocks-charts-results" class="stocks-charts-results"></div>
+    </div>
+  </div>
+</main>
+
+<main id="view-watchlists" class="view">
+  <iframe id="watchlists-frame" title="Watchlists" src="about:blank"></iframe>
+</main>
+
+<main id="view-news" class="view" hidden>
+  <div class="news-page">
+    <header class="news-head">
+      <div>
+        <h2>News</h2>
+        <p id="news-subtitle" class="src">Per-ticker headlines from Yahoo Finance, Finviz, Google Finance and Massive · press Refresh to load</p>
+      </div>
+      <div class="news-actions">
+        <button id="news-watchlists" class="navbtn" type="button"
+                title="Populate tickers from your watchlists; press Refresh to fetch">Load my watchlists</button>
+        <button id="news-refresh" class="navbtn accent" type="button">Refresh</button>
+        <span id="news-updated" class="src"></span>
+      </div>
+    </header>
+    <div class="news-tabs" role="tablist" aria-label="News filter">
+      <button id="news-tab-headlines" class="news-tab active" type="button"
+              data-news-filter="headlines" role="tab" aria-selected="true">Headlines</button>
+      <button id="news-tab-earnings" class="news-tab" type="button"
+              data-news-filter="earnings" role="tab" aria-selected="false">Earnings</button>
+    </div>
+    <div id="news-market-note" class="news-market-note" hidden>
+      Market-wide earnings feed · Google News + Yahoo Finance · press Refresh to load.
+    </div>
+    <div class="news-controls">
+      <form id="news-add-form" class="news-add">
+        <input id="news-ticker-input" type="text" maxlength="12"
+               placeholder="Add ticker…" autocomplete="off" />
+        <button type="submit">Add ticker</button>
+      </form>
+      <div id="news-sources" class="news-sources" role="group" aria-label="News sources">
+        <label><input type="checkbox" value="yahoo" checked/> Yahoo</label>
+        <label><input type="checkbox" value="finviz" checked/> Finviz</label>
+        <label><input type="checkbox" value="google" checked/> Google</label>
+        <label><input type="checkbox" value="massive" checked/> Massive</label>
+      </div>
+      <label id="news-auto-wrap" class="news-auto" hidden>
+        <input id="news-auto-add" type="checkbox" checked/>
+        Auto-add positive earnings to Earnings
+      </label>
+      <span id="news-count" class="src"></span>
+    </div>
+    <div id="news-tickers" class="news-tickers"></div>
+    <div id="news-status" class="news-status"></div>
+    <div id="news-notice" class="news-notice" hidden></div>
+    <div id="news-feed" class="news-feed"></div>
+    <section id="news-saved-section" class="news-saved-section" hidden>
+      <header class="news-saved-head">
+        <div>
+          <h3>Saved earnings news</h3>
+          <p class="src">Articles that triggered an auto-add to your Earnings watchlist.</p>
+        </div>
+        <div class="news-actions">
+          <span id="news-saved-count" class="src"></span>
+          <button id="news-saved-refresh" class="navbtn" type="button">Refresh</button>
+        </div>
+      </header>
+      <div id="news-saved-list" class="news-saved-list"></div>
+    </section>
+  </div>
+</main>
+
+<main id="view-screener" class="view" hidden>
+  <section id="screener-main">
+    <div class="screener-head">
+      <div class="screener-meta">
+        <span id="screen-title">Screener</span>
+        <span id="screen-dirty" class="screen-dirty" hidden>unsaved</span>
+        <span id="screen-subtitle" class="src"></span>
+      </div>
+      <div class="screener-actions">
+        <label class="screen-timeframe"
+               title="Screen timeframe: formulas, ADR/volume and indicator alerts evaluate on these bars. Intraday uses Massive regular-hours data; RS, RSI_ROC and EP9 stay daily.">
+          Timeframe
+          <select id="screen-timeframe" name="timeframe" aria-label="Screen timeframe"></select>
+        </label>
+        <label class="screen-asof-pick"
+               title="Run this screen as of a past session (cached history only)">
+          As of
+          <input id="screen-asof-date" type="date"
+                 aria-label="Run screen as of date"/>
+        </label>
+        <span id="screen-asof" class="src"></span>
+        <span id="screen-freshness" class="freshness-badge" hidden></span>
+        <button id="screen-filters-toggle" class="navbtn" type="button"
+                aria-expanded="true" aria-controls="screen-filters">Filters</button>
+        <button id="screen-run" class="navbtn accent" type="button">Run</button>
+        <button id="screen-stop" class="navbtn" type="button" hidden>Stop</button>
+      </div>
+      <div id="screen-picker" class="screen-picker"></div>
+      <div id="screen-historical-note" class="screen-historical-note" hidden></div>
+    </div>
+    <div id="screener-body" class="screener-body">
+      <button type="button" id="screen-filters-rail" class="screener-rail"
+              aria-controls="screen-filters" aria-expanded="false"
+              aria-label="Expand filters" title="Expand filters">
+        <span class="screener-rail-chevron" aria-hidden="true">›</span>
+        <span class="screener-rail-label" aria-hidden="true">Filters</span>
+      </button>
+      <aside id="screen-filters" class="screener-side">
+        <div class="screener-side-head">
+          <span>Filters</span>
+          <button type="button" id="screen-filters-collapse"
+                  class="screener-side-collapse" aria-controls="screen-filters"
+                  aria-label="Collapse filters" title="Collapse filters">‹</button>
+        </div>
+        <aside id="screen-signals" class="screen-signals-bar" aria-label="Indicator alerts"></aside>
+        <form id="screen-form" class="screener-filters"></form>
+      </aside>
+      <section id="screen-results-pane" class="screener-results-pane">
+        <div id="screen-filter-chips" class="screen-filter-chips" aria-live="polite"></div>
+        <div id="screen-status" class="screener-status"></div>
+        <div id="screen-results" class="screener-results"></div>
+      </section>
+    </div>
+    <div id="screen-filters-backdrop" class="screener-drawer-backdrop"
+         aria-hidden="true" hidden></div>
+  </section>
+</main>
+
+<main id="view-journal" class="view" hidden>
+  <section id="journal-main">
+    <div class="screener-head">
+      <div class="screener-meta">
+        <span id="journal-title">Journal</span>
+        <span id="journal-subtitle" class="src">Private daily notes</span>
+      </div>
+      <div class="screener-actions journal-toolbar">
+        <button id="journal-prev" class="navbtn" type="button"
+                title="Previous day" aria-label="Previous day">‹</button>
+        <label class="journal-field">Date
+          <input id="journal-date" type="date" aria-label="Journal date" />
+        </label>
+        <button id="journal-today" class="navbtn" type="button">Today</button>
+        <button id="journal-next" class="navbtn" type="button"
+                title="Next day" aria-label="Next day">›</button>
+        <div class="journal-mode" role="tablist" aria-label="Journal mode">
+          <button id="journal-write-tab" class="ptab active" type="button"
+                  data-journal-mode="write" role="tab" aria-selected="true">Write</button>
+          <button id="journal-preview-tab" class="ptab" type="button"
+                  data-journal-mode="preview" role="tab"
+                  aria-selected="false">Preview</button>
+        </div>
+        <span id="journal-status" class="src" aria-live="polite"></span>
+      </div>
+    </div>
+    <textarea id="journal-body" class="journal-body" spellcheck="true"
+              maxlength="200000" aria-label="Journal entry"
+              placeholder="Write today's notes…"></textarea>
+    <div id="journal-preview" class="journal-preview markdown" hidden></div>
+  </section>
+</main>
+
+<main id="view-pipeline" class="view" hidden>
+  <div class="subtabs pipeline-tabs">
+    <button data-ptab="graph" class="ptab active">LangGraph</button>
+    <button data-ptab="spec" class="ptab">Roles &amp; State</button>
+    <button data-ptab="verify" class="ptab">Verify</button>
+    <button data-ptab="drift" class="ptab">Drift</button>
+    <button data-ptab="fidelity" class="ptab">Fidelity</button>
+  </div>
+  <div id="pipeline-content" class="content wide"></div>
+</main>
+
+<main id="view-admin" class="view" hidden>
+  <div class="admin-page">
+    <header class="admin-head">
+      <div>
+        <div class="sa-eyebrow">Administration</div>
+        <h1>Platform admin</h1>
+        <p class="src">Accounts, module access, shared analyses and runtime status.</p>
+      </div>
+      <div class="admin-head-actions">
+        <span id="admin-updated" class="src"></span>
+        <button id="admin-refresh" class="navbtn" type="button">Refresh</button>
+      </div>
+    </header>
+    <div class="subtabs admin-tabs" role="tablist" aria-label="Admin sections">
+      <button class="ptab atab active" data-atab="users" role="tab">Users</button>
+      <button class="ptab atab" data-atab="sharing" role="tab">Sharing</button>
+      <button class="ptab atab" data-atab="watchlists" role="tab">Watchlists</button>
+      <button class="ptab atab" data-atab="tabs" role="tab">Tabs</button>
+      <button class="ptab atab" data-atab="events" role="tab">Events</button>
+      <button class="ptab atab" data-atab="system" role="tab">System</button>
+    </div>
+    <div id="admin-content" class="content wide"></div>
+  </div>
+</main>
+
+<div id="admin-modal" class="modal-backdrop" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="admin-modal-title">Edit account</h3>
+      <button id="admin-modal-close" class="navbtn" title="close">✕</button>
+    </div>
+    <form id="admin-edit-form" class="run-form admin-form">
+      <label>Role
+        <select id="admin-edit-role">
+          <option value="user">user</option>
+          <option value="admin">admin</option>
+        </select>
+      </label>
+      <label>Runs per window
+        <input id="admin-edit-quota" type="number" min="0" step="1" placeholder="5"/>
+      </label>
+      <label>Window hours
+        <input id="admin-edit-window" type="number" min="1" step="1" placeholder="5"/>
+      </label>
+      <label>New password
+        <input id="admin-edit-password" type="password"
+               placeholder="leave blank to keep current"/>
+      </label>
+      <p class="cost-note">Changing the password signs the user out everywhere else.</p>
+      <p class="admin-error" id="admin-edit-error"></p>
+      <button type="submit">Save account</button>
+    </form>
+  </div>
+</div>
+
+<!-- Run new analysis modal -->
+<div id="run-modal" class="modal-backdrop" hidden>
+  <div class="modal">
+    <div class="modal-head">
+      <h3>Run new analysis</h3>
+      <button id="modal-close" class="navbtn" title="close">✕</button>
+    </div>
+    <div class="run-form">
+      <label>Ticker <input id="nr-ticker" placeholder="NVDA" maxlength="12"/></label>
+      <label>Date <input id="nr-date" type="date"/></label>
+      <label>Model profile
+        <select id="nr-profile"></select>
+      </label>
+      <fieldset class="analysts">
+        <legend>Analysts</legend>
+        <label><input type="checkbox" value="market" checked/> market</label>
+        <label><input type="checkbox" value="news" checked/> news</label>
+        <label><input type="checkbox" value="social"/> social</label>
+        <label><input type="checkbox" value="fundamentals"/> fundamentals</label>
+      </fieldset>
+      <button id="nr-run">Run</button>
+    </div>
+    <p class="cost-note" id="nr-rationale"></p>
+    <pre id="job-log" class="job-log"></pre>
+  </div>
+</div>
+
+<div id="screen-hover-card" class="screen-hover-card" hidden>
+  <header>
+    <b id="screen-hover-symbol"></b>
+    <span id="screen-hover-quote" class="src"></span>
+  </header>
+  <div id="screen-hover-chart"></div>
+</div>
+
+<div id="chart-modal" class="chart-modal" hidden>
+  <div class="chart-modal-box" role="dialog" aria-modal="true"
+       tabindex="-1"
+       aria-labelledby="chart-modal-title">
+    <header>
+      <span id="chart-modal-title"></span>
+      <span id="chart-modal-meta" class="chart-modal-meta"></span>
+      <span id="chart-modal-adr" class="screen-chart-adr"
+            title="Average daily range: mean of 100 × (H − L) / L over the last 20 daily bars">ADR: —</span>
+      <span id="chart-modal-catr" class="screen-chart-catr"
+            title="CATR: (close − previous close) / ATR(14) of the previous daily bar">CATR: —</span>
+      <span id="chart-modal-viz" class="screen-chart-viz" hidden></span>
+      <div id="chart-modal-labels" class="screen-chart-labels modal mini"></div>
+      <div id="chart-modal-draw-tools" class="chart-modal-draw-tools"
+           role="toolbar" aria-label="Drawing tools" hidden></div>
+      <button id="chart-modal-close" type="button" title="close"
+              aria-label="Close chart">✕</button>
+    </header>
+    <div id="chart-modal-toolbar" class="chart-adv-toolbar" hidden></div>
+    <div id="chart-modal-body"></div>
+    <div id="chart-journal-pop" class="chart-journal-pop" hidden>
+      <div class="chart-journal-head">
+        <b id="chart-journal-symbol"></b>
+        <label class="chart-journal-date-label">Day
+          <input type="date" id="chart-journal-date"/>
+        </label>
+        <button id="chart-journal-close" type="button" title="Discard"
+                aria-label="Discard chart note">✕</button>
+      </div>
+      <textarea id="chart-journal-note" rows="4" maxlength="4000"
+                placeholder="Your notes for this chart…"
+                aria-label="Chart notes"></textarea>
+      <div class="chart-journal-actions">
+        <span id="chart-journal-status" class="chart-journal-status"></span>
+        <button id="chart-journal-save" class="navbtn accent" type="button">
+          Save to Journal</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="chart-layout-modal" class="modal-backdrop" hidden>
+  <div class="modal chart-layout-modal" role="dialog" aria-modal="true"
+       aria-labelledby="chart-layout-title">
+    <div class="modal-head">
+      <h3 id="chart-layout-title">Chart layouts</h3>
+      <button id="chart-layout-close" class="navbtn" type="button"
+              title="close">✕</button>
+    </div>
+    <div class="chart-layout-body">
+      <p id="chart-layout-current" class="src"></p>
+      <div class="chart-layout-save">
+        <input id="chart-layout-name" maxlength="40" spellcheck="false"
+               placeholder="Layout name"/>
+        <button id="chart-layout-save" class="navbtn accent" type="button">Save current</button>
+        <button id="chart-layout-reset" class="navbtn" type="button">Reset to grid</button>
+      </div>
+      <div id="chart-layout-list" class="chart-layout-list"></div>
+      <p class="src">Layouts remember the chart type, interval/range, indicators
+        (including each indicator's parameter values), volume, colour mode and
+        Renko settings. Drawings are restored only for the symbol and interval
+        they were saved on.</p>
+    </div>
+  </div>
+</div>
+
+<div id="formula-modal" class="modal-backdrop" hidden>
+  <div class="modal formula-modal" role="dialog" aria-modal="true"
+       aria-labelledby="formula-title">
+    <div class="modal-head">
+      <h3 id="formula-title">Formula</h3>
+      <button id="formula-close" class="navbtn" type="button" title="close">✕</button>
+    </div>
+    <div class="formula-layout">
+      <div class="formula-main">
+        <div class="formula-toolbar">
+          <span id="formula-hint" class="src">Condition or score evaluated on the latest daily bar.</span>
+          <span id="formula-count" class="src"></span>
+        </div>
+        <textarea id="formula-input" spellcheck="false" autocomplete="off"
+                  placeholder="C / C5 >= 1.15 AND C >= 3 AND MINV3.1 >= 100000"></textarea>
+        <label id="formula-enabled-wrap" class="formula-example" hidden>
+          <span><input id="formula-enabled" type="checkbox"/> Use Global filter</span>
+        </label>
+        <div id="formula-error" class="formula-error" role="alert"></div>
+        <label class="formula-example">Load example
+          <select id="formula-examples"></select>
+        </label>
+      </div>
+      <aside class="formula-side">
+        <label class="formula-search">Find
+          <input id="formula-search" placeholder="Function or variable…"/>
+        </label>
+        <div id="formula-reference" class="formula-reference"></div>
+      </aside>
+    </div>
+    <div class="formula-foot">
+      <span id="formula-status" class="src"></span>
+      <div class="formula-foot-actions">
+        <button id="formula-clear" class="navbtn" type="button">Clear</button>
+        <button id="formula-validate" class="navbtn" type="button">Validate</button>
+        <button id="formula-apply" class="navbtn accent" type="button">Apply</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="stock-detail-modal" class="chart-modal" hidden>
+  <div class="chart-modal-box" role="dialog" aria-modal="true"
+       aria-labelledby="stock-detail-title">
+    <header>
+      <span id="stock-detail-title"></span>
+      <div class="stock-detail-controls">
+        <select id="stock-detail-interval" aria-label="Chart interval">
+          <option value="daily">D</option>
+          <option value="weekly">W</option>
+          <option value="5m">5M</option>
+          <option value="15m">15M</option>
+          <option value="30m">30M</option>
+          <option value="1h">1H</option>
+          <option value="2h">2H</option>
+          <option value="195m">195M</option>
+        </select>
+        <select id="stock-detail-range" aria-label="Chart range">
+          <option value="1M">1M</option>
+          <option value="3M">3M</option>
+          <option value="6M">6M</option>
+          <option value="1Y" selected>1Y</option>
+        </select>
+        <span id="stock-detail-viz" class="screen-chart-viz" hidden></span>
+      </div>
+      <button id="stock-detail-close" type="button" title="close"
+              aria-label="Close chart">✕</button>
+    </header>
+    <div id="stock-detail-options" class="stock-detail-options"></div>
+    <div id="stock-detail-body"></div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<script src="https://unpkg.com/lightweight-charts@5.0/dist/lightweight-charts.standalone.production.js"></script>
+<script src="https://s3.tradingview.com/tv.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.2/dist/d3.min.js"></script>
+<script src="/static/chart-indicators.js?v=20261129a"></script>
+<script src="/static/chart-indicator-config.js?v=20261203a"></script>
+<script src="/static/chart-colors.js?v=20261203a"></script>
+<script src="/static/chart-alerts.js?v=20261207b"></script>
+<script src="/static/chart-ttm.js?v=20261207a"></script>
+<script src="/static/chart-drawings.js?v=20261121b"></script>
+<script src="/static/chart-markers.js?v=20261122b"></script>
+<script src="/static/app.js?v=20261213c"></script>
+</body>
+</html>

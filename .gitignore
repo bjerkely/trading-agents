@@ -1,0 +1,37 @@
+# secrets
+.env
+.env.*
+!*.example
+
+# accounts
+viewer/users.json
+
+# runtime data
+data/
+.caches/
+viewer/cache/
+viewer/app.db
+viewer/app.db-*
+*.db
+*.sqlite3
+intraday-ltf.json
+
+# generated market data (rebuild with `npm run refresh`)
+industries/data/
+
+# python / node
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.venv/
+industries/node_modules/
+
+# generated SPA bundle is committed for the viewer; keep other dist output out
+dist/
+!industries/dist/
+!industries/dist/**
+
+# tooling
+tool-output/
+.pytest_cache/

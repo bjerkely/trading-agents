@@ -1,0 +1,7 @@
+{
+  "admin": {"password": "changeme", "role": "admin", "workspace": "main"},
+  "alice": {"password": "alicepw", "role": "user",
+            "quota_runs": 5, "quota_window_hours": 5},
+  "bob": {"password": "bobpw", "role": "user",
+          "quota_runs": 5, "quota_window_hours": 5}
+}

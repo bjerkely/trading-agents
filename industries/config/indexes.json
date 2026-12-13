@@ -1,0 +1,3310 @@
+{
+  "generatedAt": "2026-12-12T21:42:55.435Z",
+  "baseDate": "2025-10-30",
+  "indexes": [
+    {
+      "id": "communication-equipment",
+      "ticker": "T-COMM",
+      "name": "Communication Equipment",
+      "section": "Communication Equipment",
+      "sector": "Technology"
+    },
+    {
+      "id": "computer-hardware",
+      "ticker": "T-HARD",
+      "name": "Computer Hardware",
+      "section": "Computer Hardware",
+      "sector": "Technology"
+    },
+    {
+      "id": "consumer-electronics",
+      "ticker": "T-CELE",
+      "name": "Consumer Electronics",
+      "section": "Consumer Electronics",
+      "sector": "Technology"
+    },
+    {
+      "id": "electronic-components",
+      "ticker": "T-COMP",
+      "name": "Electronic Components",
+      "section": "Electronic Components",
+      "sector": "Technology"
+    },
+    {
+      "id": "electronics-and-computer-distribution",
+      "ticker": "T-DIST",
+      "name": "Electronics & Computer Distribution",
+      "section": "Electronics & Computer Distribution",
+      "sector": "Technology"
+    },
+    {
+      "id": "information-technology-services",
+      "ticker": "T-ITSV",
+      "name": "Information Technology Services",
+      "section": "Information Technology Services",
+      "sector": "Technology"
+    },
+    {
+      "id": "scientific-and-technical-instruments",
+      "ticker": "T-INST",
+      "name": "Scientific & Technical Instruments",
+      "section": "Scientific & Technical Instruments",
+      "sector": "Technology"
+    },
+    {
+      "id": "semiconductor-equipment-and-materials",
+      "ticker": "T-SEMQ",
+      "name": "Semiconductor Equipment & Materials",
+      "section": "Semiconductor Equipment & Materials",
+      "sector": "Technology"
+    },
+    {
+      "id": "semiconductors",
+      "ticker": "T-SEMI",
+      "name": "Semiconductors",
+      "section": "Semiconductors",
+      "sector": "Technology"
+    },
+    {
+      "id": "software-application",
+      "ticker": "T-SWAP",
+      "name": "Software - Application",
+      "section": "Software - Application",
+      "sector": "Technology"
+    },
+    {
+      "id": "software-infrastructure",
+      "ticker": "T-SWIN",
+      "name": "Software - Infrastructure",
+      "section": "Software - Infrastructure",
+      "sector": "Technology"
+    },
+    {
+      "id": "solar",
+      "ticker": "T-SOLR",
+      "name": "Solar",
+      "section": "Solar",
+      "sector": "Technology"
+    },
+    {
+      "id": "all-technology",
+      "ticker": "T-ALL",
+      "name": "All Technology",
+      "section": "",
+      "aggregate": true,
+      "sector": "Technology"
+    },
+    {
+      "id": "biotechnology",
+      "ticker": "H-BIOT",
+      "name": "Biotechnology",
+      "section": "Biotechnology",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "diagnostics-and-research",
+      "ticker": "H-DIAG",
+      "name": "Diagnostics & Research",
+      "section": "Diagnostics & Research",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "drug-manufacturers-general",
+      "ticker": "H-PHRM",
+      "name": "Drug Manufacturers - General",
+      "section": "Drug Manufacturers - General",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "drug-manufacturers-specialty-and-generic",
+      "ticker": "H-DRGX",
+      "name": "Drug Manufacturers - Specialty & Generic",
+      "section": "Drug Manufacturers - Specialty & Generic",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "health-information-services",
+      "ticker": "H-HCIT",
+      "name": "Health Information Services",
+      "section": "Health Information Services",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "healthcare-plans",
+      "ticker": "H-HPLN",
+      "name": "Healthcare Plans",
+      "section": "Healthcare Plans",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "medical-care-facilities",
+      "ticker": "H-HCFA",
+      "name": "Medical Care Facilities",
+      "section": "Medical Care Facilities",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "medical-devices",
+      "ticker": "H-MDEV",
+      "name": "Medical Devices",
+      "section": "Medical Devices",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "medical-distribution",
+      "ticker": "H-MDIS",
+      "name": "Medical Distribution",
+      "section": "Medical Distribution",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "medical-instruments-and-supplies",
+      "ticker": "H-MINS",
+      "name": "Medical Instruments & Supplies",
+      "section": "Medical Instruments & Supplies",
+      "sector": "Healthcare"
+    },
+    {
+      "id": "all-healthcare",
+      "ticker": "H-ALL",
+      "name": "All Healthcare",
+      "section": "",
+      "sector": "Healthcare",
+      "aggregate": true
+    },
+    {
+      "id": "asset-management",
+      "ticker": "F-ASMAN",
+      "name": "Asset Management",
+      "section": "Asset Management",
+      "sector": "Financials"
+    },
+    {
+      "id": "banks-diversified",
+      "ticker": "F-BADIV",
+      "name": "Banks - Diversified",
+      "section": "Banks - Diversified",
+      "sector": "Financials"
+    },
+    {
+      "id": "capital-markets",
+      "ticker": "F-CAMAR",
+      "name": "Capital Markets",
+      "section": "Capital Markets",
+      "sector": "Financials"
+    },
+    {
+      "id": "credit-services",
+      "ticker": "F-CRSER",
+      "name": "Credit Services",
+      "section": "Credit Services",
+      "sector": "Financials"
+    },
+    {
+      "id": "financial-conglomerates",
+      "ticker": "F-FICON",
+      "name": "Financial Conglomerates",
+      "section": "Financial Conglomerates",
+      "sector": "Financials"
+    },
+    {
+      "id": "financial-data-and-stock-exchanges",
+      "ticker": "F-FDSE",
+      "name": "Financial Data & Stock Exchanges",
+      "section": "Financial Data & Stock Exchanges",
+      "sector": "Financials"
+    },
+    {
+      "id": "insurance-diversified",
+      "ticker": "F-INDIV",
+      "name": "Insurance - Diversified",
+      "section": "Insurance - Diversified",
+      "sector": "Financials"
+    },
+    {
+      "id": "insurance-life",
+      "ticker": "F-INLIF",
+      "name": "Insurance - Life",
+      "section": "Insurance - Life",
+      "sector": "Financials"
+    },
+    {
+      "id": "insurance-property-and-casualty",
+      "ticker": "F-IPC",
+      "name": "Insurance - Property & Casualty",
+      "section": "Insurance - Property & Casualty",
+      "sector": "Financials"
+    },
+    {
+      "id": "insurance-reinsurance",
+      "ticker": "F-INREI",
+      "name": "Insurance - Reinsurance",
+      "section": "Insurance - Reinsurance",
+      "sector": "Financials"
+    },
+    {
+      "id": "insurance-specialty",
+      "ticker": "F-INSPE",
+      "name": "Insurance - Specialty",
+      "section": "Insurance - Specialty",
+      "sector": "Financials"
+    },
+    {
+      "id": "insurance-brokers",
+      "ticker": "F-INBRO",
+      "name": "Insurance Brokers",
+      "section": "Insurance Brokers",
+      "sector": "Financials"
+    },
+    {
+      "id": "mortgage-finance",
+      "ticker": "F-MOFIN",
+      "name": "Mortgage Finance",
+      "section": "Mortgage Finance",
+      "sector": "Financials"
+    },
+    {
+      "id": "shell-companies",
+      "ticker": "F-SHCOM",
+      "name": "Shell Companies",
+      "section": "Shell Companies",
+      "sector": "Financials"
+    },
+    {
+      "id": "all-financials",
+      "ticker": "F-ALL",
+      "name": "All Financials",
+      "section": "",
+      "sector": "Financials",
+      "aggregate": true
+    },
+    {
+      "id": "apparel-manufacturing",
+      "ticker": "C-APMAN",
+      "name": "Apparel Manufacturing",
+      "section": "Apparel Manufacturing",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "apparel-retail",
+      "ticker": "C-APRET",
+      "name": "Apparel Retail",
+      "section": "Apparel Retail",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "auto-and-truck-dealerships",
+      "ticker": "C-ATD",
+      "name": "Auto & Truck Dealerships",
+      "section": "Auto & Truck Dealerships",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "auto-manufacturers",
+      "ticker": "C-AUMAN",
+      "name": "Auto Manufacturers",
+      "section": "Auto Manufacturers",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "auto-parts",
+      "ticker": "C-AUPAR",
+      "name": "Auto Parts",
+      "section": "Auto Parts",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "department-stores",
+      "ticker": "C-DESTO",
+      "name": "Department Stores",
+      "section": "Department Stores",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "footwear-and-accessories",
+      "ticker": "C-FOACC",
+      "name": "Footwear & Accessories",
+      "section": "Footwear & Accessories",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "furnishings-fixtures-and-appliances",
+      "ticker": "C-FFA",
+      "name": "Furnishings Fixtures & Appliances",
+      "section": "Furnishings Fixtures & Appliances",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "gambling",
+      "ticker": "C-GAMBL",
+      "name": "Gambling",
+      "section": "Gambling",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "home-improvement-retail",
+      "ticker": "C-HIR",
+      "name": "Home Improvement Retail",
+      "section": "Home Improvement Retail",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "internet-retail",
+      "ticker": "C-INRET",
+      "name": "Internet Retail",
+      "section": "Internet Retail",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "leisure",
+      "ticker": "C-LEISU",
+      "name": "Leisure",
+      "section": "Leisure",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "lodging",
+      "ticker": "C-LODGI",
+      "name": "Lodging",
+      "section": "Lodging",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "luxury-goods",
+      "ticker": "C-LUGOO",
+      "name": "Luxury Goods",
+      "section": "Luxury Goods",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "packaging-and-containers",
+      "ticker": "C-PACON",
+      "name": "Packaging & Containers",
+      "section": "Packaging & Containers",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "personal-services",
+      "ticker": "C-PESER",
+      "name": "Personal Services",
+      "section": "Personal Services",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "recreational-vehicles",
+      "ticker": "C-REVEH",
+      "name": "Recreational Vehicles",
+      "section": "Recreational Vehicles",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "residential-construction",
+      "ticker": "C-RECON",
+      "name": "Residential Construction",
+      "section": "Residential Construction",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "resorts-and-casinos",
+      "ticker": "C-RECAS",
+      "name": "Resorts & Casinos",
+      "section": "Resorts & Casinos",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "restaurants",
+      "ticker": "C-RESTA",
+      "name": "Restaurants",
+      "section": "Restaurants",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "specialty-retail",
+      "ticker": "C-SPRET",
+      "name": "Specialty Retail",
+      "section": "Specialty Retail",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "textile-manufacturing",
+      "ticker": "C-TEMAN",
+      "name": "Textile Manufacturing",
+      "section": "Textile Manufacturing",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "travel-services",
+      "ticker": "C-TRSER",
+      "name": "Travel Services",
+      "section": "Travel Services",
+      "sector": "Consumer Cyclical"
+    },
+    {
+      "id": "all-consumer-cyclical",
+      "ticker": "C-ALL",
+      "name": "All Consumer Cyclical",
+      "section": "",
+      "sector": "Consumer Cyclical",
+      "aggregate": true
+    },
+    {
+      "id": "advertising-agencies",
+      "ticker": "CS-ADAGE",
+      "name": "Advertising Agencies",
+      "section": "Advertising Agencies",
+      "sector": "Communication Services"
+    },
+    {
+      "id": "broadcasting",
+      "ticker": "CS-BROAD",
+      "name": "Broadcasting",
+      "section": "Broadcasting",
+      "sector": "Communication Services"
+    },
+    {
+      "id": "electronic-gaming-and-multimedia",
+      "ticker": "CS-EGM",
+      "name": "Electronic Gaming & Multimedia",
+      "section": "Electronic Gaming & Multimedia",
+      "sector": "Communication Services"
+    },
+    {
+      "id": "entertainment",
+      "ticker": "CS-ENTER",
+      "name": "Entertainment",
+      "section": "Entertainment",
+      "sector": "Communication Services"
+    },
+    {
+      "id": "internet-content-and-information",
+      "ticker": "CS-ICI",
+      "name": "Internet Content & Information",
+      "section": "Internet Content & Information",
+      "sector": "Communication Services"
+    },
+    {
+      "id": "publishing",
+      "ticker": "CS-PUBLI",
+      "name": "Publishing",
+      "section": "Publishing",
+      "sector": "Communication Services"
+    },
+    {
+      "id": "telecom-services",
+      "ticker": "CS-TESER",
+      "name": "Telecom Services",
+      "section": "Telecom Services",
+      "sector": "Communication Services"
+    },
+    {
+      "id": "all-communication-services",
+      "ticker": "CS-ALL",
+      "name": "All Communication Services",
+      "section": "",
+      "sector": "Communication Services",
+      "aggregate": true
+    },
+    {
+      "id": "aerospace-and-defense",
+      "ticker": "I-AEDEF",
+      "name": "Aerospace & Defense",
+      "section": "Aerospace & Defense",
+      "sector": "Industrials"
+    },
+    {
+      "id": "airlines",
+      "ticker": "I-AIRLI",
+      "name": "Airlines",
+      "section": "Airlines",
+      "sector": "Industrials"
+    },
+    {
+      "id": "airports-and-air-services",
+      "ticker": "I-AAS",
+      "name": "Airports & Air Services",
+      "section": "Airports & Air Services",
+      "sector": "Industrials"
+    },
+    {
+      "id": "building-products-and-equipment",
+      "ticker": "I-BPE",
+      "name": "Building Products & Equipment",
+      "section": "Building Products & Equipment",
+      "sector": "Industrials"
+    },
+    {
+      "id": "business-equipment-and-supplies",
+      "ticker": "I-BES",
+      "name": "Business Equipment & Supplies",
+      "section": "Business Equipment & Supplies",
+      "sector": "Industrials"
+    },
+    {
+      "id": "conglomerates",
+      "ticker": "I-CONGL",
+      "name": "Conglomerates",
+      "section": "Conglomerates",
+      "sector": "Industrials"
+    },
+    {
+      "id": "consulting-services",
+      "ticker": "I-COSER",
+      "name": "Consulting Services",
+      "section": "Consulting Services",
+      "sector": "Industrials"
+    },
+    {
+      "id": "electrical-equipment-and-parts",
+      "ticker": "I-EEP",
+      "name": "Electrical Equipment & Parts",
+      "section": "Electrical Equipment & Parts",
+      "sector": "Industrials"
+    },
+    {
+      "id": "engineering-and-construction",
+      "ticker": "I-ENCON",
+      "name": "Engineering & Construction",
+      "section": "Engineering & Construction",
+      "sector": "Industrials"
+    },
+    {
+      "id": "farm-and-heavy-construction-machinery",
+      "ticker": "I-FHCM",
+      "name": "Farm & Heavy Construction Machinery",
+      "section": "Farm & Heavy Construction Machinery",
+      "sector": "Industrials"
+    },
+    {
+      "id": "industrial-distribution",
+      "ticker": "I-INDIS",
+      "name": "Industrial Distribution",
+      "section": "Industrial Distribution",
+      "sector": "Industrials"
+    },
+    {
+      "id": "integrated-freight-and-logistics",
+      "ticker": "I-IFL",
+      "name": "Integrated Freight & Logistics",
+      "section": "Integrated Freight & Logistics",
+      "sector": "Industrials"
+    },
+    {
+      "id": "marine-shipping",
+      "ticker": "I-MASHI",
+      "name": "Marine Shipping",
+      "section": "Marine Shipping",
+      "sector": "Industrials"
+    },
+    {
+      "id": "metal-fabrication",
+      "ticker": "I-MEFAB",
+      "name": "Metal Fabrication",
+      "section": "Metal Fabrication",
+      "sector": "Industrials"
+    },
+    {
+      "id": "pollution-and-treatment-controls",
+      "ticker": "I-PTC",
+      "name": "Pollution & Treatment Controls",
+      "section": "Pollution & Treatment Controls",
+      "sector": "Industrials"
+    },
+    {
+      "id": "railroads",
+      "ticker": "I-RAILR",
+      "name": "Railroads",
+      "section": "Railroads",
+      "sector": "Industrials"
+    },
+    {
+      "id": "rental-and-leasing-services",
+      "ticker": "I-RLS",
+      "name": "Rental & Leasing Services",
+      "section": "Rental & Leasing Services",
+      "sector": "Industrials"
+    },
+    {
+      "id": "security-and-protection-services",
+      "ticker": "I-SPS",
+      "name": "Security & Protection Services",
+      "section": "Security & Protection Services",
+      "sector": "Industrials"
+    },
+    {
+      "id": "specialty-business-services",
+      "ticker": "I-SBS",
+      "name": "Specialty Business Services",
+      "section": "Specialty Business Services",
+      "sector": "Industrials"
+    },
+    {
+      "id": "specialty-industrial-machinery",
+      "ticker": "I-SIM",
+      "name": "Specialty Industrial Machinery",
+      "section": "Specialty Industrial Machinery",
+      "sector": "Industrials"
+    },
+    {
+      "id": "staffing-and-employment-services",
+      "ticker": "I-SES",
+      "name": "Staffing & Employment Services",
+      "section": "Staffing & Employment Services",
+      "sector": "Industrials"
+    },
+    {
+      "id": "tools-and-accessories",
+      "ticker": "I-TOACC",
+      "name": "Tools & Accessories",
+      "section": "Tools & Accessories",
+      "sector": "Industrials"
+    },
+    {
+      "id": "trucking",
+      "ticker": "I-TRUCK",
+      "name": "Trucking",
+      "section": "Trucking",
+      "sector": "Industrials"
+    },
+    {
+      "id": "waste-management",
+      "ticker": "I-WAMAN",
+      "name": "Waste Management",
+      "section": "Waste Management",
+      "sector": "Industrials"
+    },
+    {
+      "id": "all-industrials",
+      "ticker": "I-ALL",
+      "name": "All Industrials",
+      "section": "",
+      "sector": "Industrials",
+      "aggregate": true
+    },
+    {
+      "id": "agricultural-inputs",
+      "ticker": "B-AGINP",
+      "name": "Agricultural Inputs",
+      "section": "Agricultural Inputs",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "aluminum",
+      "ticker": "B-ALUMI",
+      "name": "Aluminum",
+      "section": "Aluminum",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "building-materials",
+      "ticker": "B-BUMAT",
+      "name": "Building Materials",
+      "section": "Building Materials",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "chemicals",
+      "ticker": "B-CHEMI",
+      "name": "Chemicals",
+      "section": "Chemicals",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "coking-coal",
+      "ticker": "B-COCOA",
+      "name": "Coking Coal",
+      "section": "Coking Coal",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "copper",
+      "ticker": "B-COPPE",
+      "name": "Copper",
+      "section": "Copper",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "gold",
+      "ticker": "B-GOLD",
+      "name": "Gold",
+      "section": "Gold",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "lumber-and-wood-production",
+      "ticker": "B-LWP",
+      "name": "Lumber & Wood Production",
+      "section": "Lumber & Wood Production",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "other-industrial-metals-and-mining",
+      "ticker": "B-OIMM",
+      "name": "Other Industrial Metals & Mining",
+      "section": "Other Industrial Metals & Mining",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "other-precious-metals-and-mining",
+      "ticker": "B-OPMM",
+      "name": "Other Precious Metals & Mining",
+      "section": "Other Precious Metals & Mining",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "paper-and-paper-products",
+      "ticker": "B-PPP",
+      "name": "Paper & Paper Products",
+      "section": "Paper & Paper Products",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "silver",
+      "ticker": "B-SILVE",
+      "name": "Silver",
+      "section": "Silver",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "specialty-chemicals",
+      "ticker": "B-SPCHE",
+      "name": "Specialty Chemicals",
+      "section": "Specialty Chemicals",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "steel",
+      "ticker": "B-STEEL",
+      "name": "Steel",
+      "section": "Steel",
+      "sector": "Basic Materials"
+    },
+    {
+      "id": "all-basic-materials",
+      "ticker": "B-ALL",
+      "name": "All Basic Materials",
+      "section": "",
+      "sector": "Basic Materials",
+      "aggregate": true
+    },
+    {
+      "id": "oil-and-gas-drilling",
+      "ticker": "E-OGD",
+      "name": "Oil & Gas Drilling",
+      "section": "Oil & Gas Drilling",
+      "sector": "Energy"
+    },
+    {
+      "id": "oil-and-gas-eandp",
+      "ticker": "E-OGEP",
+      "name": "Oil & Gas E&P",
+      "section": "Oil & Gas E&P",
+      "sector": "Energy"
+    },
+    {
+      "id": "oil-and-gas-equipment-and-services",
+      "ticker": "E-OGES",
+      "name": "Oil & Gas Equipment & Services",
+      "section": "Oil & Gas Equipment & Services",
+      "sector": "Energy"
+    },
+    {
+      "id": "oil-and-gas-integrated",
+      "ticker": "E-OGI",
+      "name": "Oil & Gas Integrated",
+      "section": "Oil & Gas Integrated",
+      "sector": "Energy"
+    },
+    {
+      "id": "oil-and-gas-midstream",
+      "ticker": "E-OGM",
+      "name": "Oil & Gas Midstream",
+      "section": "Oil & Gas Midstream",
+      "sector": "Energy"
+    },
+    {
+      "id": "oil-and-gas-refining-and-marketing",
+      "ticker": "E-OGRM",
+      "name": "Oil & Gas Refining & Marketing",
+      "section": "Oil & Gas Refining & Marketing",
+      "sector": "Energy"
+    },
+    {
+      "id": "thermal-coal",
+      "ticker": "E-THCOA",
+      "name": "Thermal Coal",
+      "section": "Thermal Coal",
+      "sector": "Energy"
+    },
+    {
+      "id": "uranium",
+      "ticker": "E-URANI",
+      "name": "Uranium",
+      "section": "Uranium",
+      "sector": "Energy"
+    },
+    {
+      "id": "all-energy",
+      "ticker": "E-ALL",
+      "name": "All Energy",
+      "section": "",
+      "sector": "Energy",
+      "aggregate": true
+    },
+    {
+      "id": "theme-aging-population-and-longevity-aging-pharma",
+      "ticker": "TH-APLAP",
+      "name": "aging pharma",
+      "section": "aging pharma",
+      "sector": "AGING POPULATION & LONGEVITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-aging-population-and-longevity-healthcare",
+      "ticker": "TH-APLH",
+      "name": "healthcare",
+      "section": "healthcare",
+      "sector": "AGING POPULATION & LONGEVITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-aging-population-and-longevity-healthy-aging",
+      "ticker": "TH-APLHA",
+      "name": "healthy aging",
+      "section": "healthy aging",
+      "sector": "AGING POPULATION & LONGEVITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-aging-population-and-longevity-senior-living",
+      "ticker": "TH-APLSL",
+      "name": "senior living",
+      "section": "senior living",
+      "sector": "AGING POPULATION & LONGEVITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-aging-population-and-longevity",
+      "ticker": "TH-APLA",
+      "name": "AGING POPULATION & LONGEVITY",
+      "section": "",
+      "sector": "AGING POPULATION & LONGEVITY",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-agriculture-and-foodtech-alt-protein",
+      "ticker": "TH-AFAP",
+      "name": "alt protein",
+      "section": "alt protein",
+      "sector": "AGRICULTURE & FOODTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-agriculture-and-foodtech-crop-inputs",
+      "ticker": "TH-AFCI",
+      "name": "crop inputs",
+      "section": "crop inputs",
+      "sector": "AGRICULTURE & FOODTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-agriculture-and-foodtech-indoor-farming",
+      "ticker": "TH-AFIF",
+      "name": "indoor farming",
+      "section": "indoor farming",
+      "sector": "AGRICULTURE & FOODTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-agriculture-and-foodtech-processing",
+      "ticker": "TH-AFP",
+      "name": "processing",
+      "section": "processing",
+      "sector": "AGRICULTURE & FOODTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-agriculture-and-foodtech-smart-farming",
+      "ticker": "TH-AFSF",
+      "name": "smart farming",
+      "section": "smart farming",
+      "sector": "AGRICULTURE & FOODTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-agriculture-and-foodtech",
+      "ticker": "TH-AFA",
+      "name": "AGRICULTURE & FOODTECH",
+      "section": "",
+      "sector": "AGRICULTURE & FOODTECH",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-ads-and-search",
+      "ticker": "TH-AIAS",
+      "name": "ads & search",
+      "section": "ads & search",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-agi",
+      "ticker": "TH-AIA",
+      "name": "agi",
+      "section": "agi",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-applications",
+      "ticker": "TH-AIA2",
+      "name": "applications",
+      "section": "applications",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-cloud",
+      "ticker": "TH-AIC",
+      "name": "cloud",
+      "section": "cloud",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-compute",
+      "ticker": "TH-AIC2",
+      "name": "compute",
+      "section": "compute",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-data",
+      "ticker": "TH-AID",
+      "name": "data",
+      "section": "data",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-edge",
+      "ticker": "TH-AIE",
+      "name": "edge",
+      "section": "edge",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-energy",
+      "ticker": "TH-AIE2",
+      "name": "energy",
+      "section": "energy",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-enterprise",
+      "ticker": "TH-AIE3",
+      "name": "enterprise",
+      "section": "enterprise",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-models",
+      "ticker": "TH-AIM",
+      "name": "models",
+      "section": "models",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-networking",
+      "ticker": "TH-AIN",
+      "name": "networking",
+      "section": "networking",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-robotics",
+      "ticker": "TH-AIR",
+      "name": "robotics",
+      "section": "robotics",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-artificial-intelligence-security",
+      "ticker": "TH-AIS",
+      "name": "security",
+      "section": "security",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-artificial-intelligence",
+      "ticker": "TH-AIA3",
+      "name": "ARTIFICIAL INTELLIGENCE",
+      "section": "",
+      "sector": "ARTIFICIAL INTELLIGENCE",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-autonomous-systems-av-and-mobility",
+      "ticker": "TH-ASAM",
+      "name": "av & mobility",
+      "section": "av & mobility",
+      "sector": "AUTONOMOUS SYSTEMS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-autonomous-systems-defense",
+      "ticker": "TH-ASD",
+      "name": "defense",
+      "section": "defense",
+      "sector": "AUTONOMOUS SYSTEMS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-autonomous-systems-industrial",
+      "ticker": "TH-ASI",
+      "name": "industrial",
+      "section": "industrial",
+      "sector": "AUTONOMOUS SYSTEMS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-autonomous-systems-machine-vision",
+      "ticker": "TH-ASMV",
+      "name": "machine vision",
+      "section": "machine vision",
+      "sector": "AUTONOMOUS SYSTEMS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-autonomous-systems-software",
+      "ticker": "TH-ASS",
+      "name": "software",
+      "section": "software",
+      "sector": "AUTONOMOUS SYSTEMS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-autonomous-systems-specialized",
+      "ticker": "TH-ASS2",
+      "name": "specialized",
+      "section": "specialized",
+      "sector": "AUTONOMOUS SYSTEMS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-autonomous-systems",
+      "ticker": "TH-ASA",
+      "name": "AUTONOMOUS SYSTEMS",
+      "section": "",
+      "sector": "AUTONOMOUS SYSTEMS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-big-data-ai-platforms",
+      "ticker": "TH-BDAP",
+      "name": "ai platforms",
+      "section": "ai platforms",
+      "sector": "BIG DATA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-big-data-analytics-and-bi",
+      "ticker": "TH-BDAB",
+      "name": "analytics & bi",
+      "section": "analytics & bi",
+      "sector": "BIG DATA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-big-data-infrastructure",
+      "ticker": "TH-BDI",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "BIG DATA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-big-data-providers",
+      "ticker": "TH-BDP",
+      "name": "providers",
+      "section": "providers",
+      "sector": "BIG DATA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-big-data",
+      "ticker": "TH-BDA",
+      "name": "BIG DATA",
+      "section": "",
+      "sector": "BIG DATA",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-biometrics-gov-and-defense",
+      "ticker": "TH-BGD",
+      "name": "gov & defense",
+      "section": "gov & defense",
+      "sector": "BIOMETRICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-biometrics-hardware",
+      "ticker": "TH-BIHAR",
+      "name": "hardware",
+      "section": "hardware",
+      "sector": "BIOMETRICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-biometrics-identity",
+      "ticker": "TH-BIIDE",
+      "name": "identity",
+      "section": "identity",
+      "sector": "BIOMETRICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-biometrics-software",
+      "ticker": "TH-BISOF",
+      "name": "software",
+      "section": "software",
+      "sector": "BIOMETRICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-biometrics",
+      "ticker": "TH-BIALL",
+      "name": "BIOMETRICS",
+      "section": "",
+      "sector": "BIOMETRICS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-data-centers",
+      "ticker": "TH-CCDC",
+      "name": "data centers",
+      "section": "data centers",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-databases",
+      "ticker": "TH-CCD",
+      "name": "databases",
+      "section": "databases",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-devops",
+      "ticker": "TH-CCD2",
+      "name": "devops",
+      "section": "devops",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-edge",
+      "ticker": "TH-CCE",
+      "name": "edge",
+      "section": "edge",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-h-saas",
+      "ticker": "TH-CCHS",
+      "name": "h-saas",
+      "section": "h-saas",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-hardware",
+      "ticker": "TH-CCH",
+      "name": "hardware",
+      "section": "hardware",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-hybrid-cloud",
+      "ticker": "TH-CCHC",
+      "name": "hybrid cloud",
+      "section": "hybrid cloud",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-hyperscalers",
+      "ticker": "TH-CCH2",
+      "name": "hyperscalers",
+      "section": "hyperscalers",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-multi-cloud",
+      "ticker": "TH-CCMC",
+      "name": "multi cloud",
+      "section": "multi cloud",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-paas",
+      "ticker": "TH-CCP",
+      "name": "paas",
+      "section": "paas",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-security",
+      "ticker": "TH-CCS",
+      "name": "security",
+      "section": "security",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cloud-computing-serverless",
+      "ticker": "TH-CCS2",
+      "name": "serverless",
+      "section": "serverless",
+      "sector": "CLOUD COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-cloud-computing",
+      "ticker": "TH-CCA",
+      "name": "CLOUD COMPUTING",
+      "section": "",
+      "sector": "CLOUD COMPUTING",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-agriculture-biofuels",
+      "ticker": "TH-CAB",
+      "name": "biofuels",
+      "section": "biofuels",
+      "sector": "COMMODITIES AGRICULTURE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-agriculture-fertilizers",
+      "ticker": "TH-CAF",
+      "name": "fertilizers",
+      "section": "fertilizers",
+      "sector": "COMMODITIES AGRICULTURE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-agriculture-grains",
+      "ticker": "TH-CAG",
+      "name": "grains",
+      "section": "grains",
+      "sector": "COMMODITIES AGRICULTURE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-agriculture-livestock",
+      "ticker": "TH-CAL",
+      "name": "livestock",
+      "section": "livestock",
+      "sector": "COMMODITIES AGRICULTURE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-agriculture-softs",
+      "ticker": "TH-CAS",
+      "name": "softs",
+      "section": "softs",
+      "sector": "COMMODITIES AGRICULTURE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-commodities-agriculture",
+      "ticker": "TH-CAA",
+      "name": "COMMODITIES AGRICULTURE",
+      "section": "",
+      "sector": "COMMODITIES AGRICULTURE",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-energy-biofuels",
+      "ticker": "TH-CEB",
+      "name": "biofuels",
+      "section": "biofuels",
+      "sector": "COMMODITIES ENERGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-energy-gas-and-lng",
+      "ticker": "TH-CEGL",
+      "name": "gas & lng",
+      "section": "gas & lng",
+      "sector": "COMMODITIES ENERGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-energy-oil",
+      "ticker": "TH-CEO",
+      "name": "oil",
+      "section": "oil",
+      "sector": "COMMODITIES ENERGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-energy-uranium",
+      "ticker": "TH-CEU",
+      "name": "uranium",
+      "section": "uranium",
+      "sector": "COMMODITIES ENERGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-commodities-energy",
+      "ticker": "TH-CEA",
+      "name": "COMMODITIES ENERGY",
+      "section": "",
+      "sector": "COMMODITIES ENERGY",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-metals-battery",
+      "ticker": "TH-CMB",
+      "name": "battery",
+      "section": "battery",
+      "sector": "COMMODITIES METALS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-metals-gold",
+      "ticker": "TH-CMG",
+      "name": "gold",
+      "section": "gold",
+      "sector": "COMMODITIES METALS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-metals-industrial",
+      "ticker": "TH-CMI",
+      "name": "industrial",
+      "section": "industrial",
+      "sector": "COMMODITIES METALS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-metals-precious",
+      "ticker": "TH-CMP",
+      "name": "precious",
+      "section": "precious",
+      "sector": "COMMODITIES METALS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-metals-rare-earth",
+      "ticker": "TH-CMRE",
+      "name": "rare earth",
+      "section": "rare earth",
+      "sector": "COMMODITIES METALS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-metals-recycling",
+      "ticker": "TH-CMR",
+      "name": "recycling",
+      "section": "recycling",
+      "sector": "COMMODITIES METALS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-commodities-metals-silver",
+      "ticker": "TH-CMS",
+      "name": "silver",
+      "section": "silver",
+      "sector": "COMMODITIES METALS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-commodities-metals",
+      "ticker": "TH-CMA",
+      "name": "COMMODITIES METALS",
+      "section": "",
+      "sector": "COMMODITIES METALS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-consumer-goods-apparel",
+      "ticker": "TH-CGA",
+      "name": "apparel",
+      "section": "apparel",
+      "sector": "CONSUMER GOODS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-consumer-goods-farm-direct",
+      "ticker": "TH-CGFD",
+      "name": "farm-direct",
+      "section": "farm-direct",
+      "sector": "CONSUMER GOODS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-consumer-goods-food",
+      "ticker": "TH-CGF",
+      "name": "food",
+      "section": "food",
+      "sector": "CONSUMER GOODS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-consumer-goods-household",
+      "ticker": "TH-CGH",
+      "name": "household",
+      "section": "household",
+      "sector": "CONSUMER GOODS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-consumer-goods-luxury",
+      "ticker": "TH-CGL",
+      "name": "luxury",
+      "section": "luxury",
+      "sector": "CONSUMER GOODS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-consumer-goods-secondhand",
+      "ticker": "TH-CGS",
+      "name": "secondhand",
+      "section": "secondhand",
+      "sector": "CONSUMER GOODS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-consumer-goods",
+      "ticker": "TH-CGA2",
+      "name": "CONSUMER GOODS",
+      "section": "",
+      "sector": "CONSUMER GOODS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-crypto-and-blockchain-enterprise",
+      "ticker": "TH-CBE",
+      "name": "enterprise",
+      "section": "enterprise",
+      "sector": "CRYPTO & BLOCKCHAIN",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-crypto-and-blockchain-infrastructure",
+      "ticker": "TH-CBI",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "CRYPTO & BLOCKCHAIN",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-crypto-and-blockchain-mining",
+      "ticker": "TH-CBM",
+      "name": "mining",
+      "section": "mining",
+      "sector": "CRYPTO & BLOCKCHAIN",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-crypto-and-blockchain-payments",
+      "ticker": "TH-CBP",
+      "name": "payments",
+      "section": "payments",
+      "sector": "CRYPTO & BLOCKCHAIN",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-crypto-and-blockchain-platforms",
+      "ticker": "TH-CBP2",
+      "name": "platforms",
+      "section": "platforms",
+      "sector": "CRYPTO & BLOCKCHAIN",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-crypto-and-blockchain-tokenization",
+      "ticker": "TH-CBT",
+      "name": "tokenization",
+      "section": "tokenization",
+      "sector": "CRYPTO & BLOCKCHAIN",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-crypto-and-blockchain",
+      "ticker": "TH-CBA",
+      "name": "CRYPTO & BLOCKCHAIN",
+      "section": "",
+      "sector": "CRYPTO & BLOCKCHAIN",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cybersecurity-cloud",
+      "ticker": "TH-CYCLO",
+      "name": "cloud",
+      "section": "cloud",
+      "sector": "CYBERSECURITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cybersecurity-endpoint",
+      "ticker": "TH-CYEND",
+      "name": "endpoint",
+      "section": "endpoint",
+      "sector": "CYBERSECURITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cybersecurity-identity-iam",
+      "ticker": "TH-CII",
+      "name": "identity iam",
+      "section": "identity iam",
+      "sector": "CYBERSECURITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cybersecurity-network",
+      "ticker": "TH-CYNET",
+      "name": "network",
+      "section": "network",
+      "sector": "CYBERSECURITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cybersecurity-siem",
+      "ticker": "TH-CYSIE",
+      "name": "siem",
+      "section": "siem",
+      "sector": "CYBERSECURITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cybersecurity-threatops",
+      "ticker": "TH-CYTHR",
+      "name": "threatops",
+      "section": "threatops",
+      "sector": "CYBERSECURITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-cybersecurity-zerotrust",
+      "ticker": "TH-CYZER",
+      "name": "zerotrust",
+      "section": "zerotrust",
+      "sector": "CYBERSECURITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-cybersecurity",
+      "ticker": "TH-CYALL",
+      "name": "CYBERSECURITY",
+      "section": "",
+      "sector": "CYBERSECURITY",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-defense-and-aerospace-aviation",
+      "ticker": "TH-DAA",
+      "name": "aviation",
+      "section": "aviation",
+      "sector": "DEFENSE & AEROSPACE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-defense-and-aerospace-cyberdefense",
+      "ticker": "TH-DAC",
+      "name": "cyberdefense",
+      "section": "cyberdefense",
+      "sector": "DEFENSE & AEROSPACE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-defense-and-aerospace-drones",
+      "ticker": "TH-DAD",
+      "name": "drones",
+      "section": "drones",
+      "sector": "DEFENSE & AEROSPACE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-defense-and-aerospace-manufacturing",
+      "ticker": "TH-DAM",
+      "name": "manufacturing",
+      "section": "manufacturing",
+      "sector": "DEFENSE & AEROSPACE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-defense-and-aerospace-missiles",
+      "ticker": "TH-DAM2",
+      "name": "missiles",
+      "section": "missiles",
+      "sector": "DEFENSE & AEROSPACE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-defense-and-aerospace-spacetech",
+      "ticker": "TH-DAS",
+      "name": "spacetech",
+      "section": "spacetech",
+      "sector": "DEFENSE & AEROSPACE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-defense-and-aerospace-weapons",
+      "ticker": "TH-DAW",
+      "name": "weapons",
+      "section": "weapons",
+      "sector": "DEFENSE & AEROSPACE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-defense-and-aerospace",
+      "ticker": "TH-DAA2",
+      "name": "DEFENSE & AEROSPACE",
+      "section": "",
+      "sector": "DEFENSE & AEROSPACE",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-digital-entertainment-betting",
+      "ticker": "TH-DEB",
+      "name": "betting",
+      "section": "betting",
+      "sector": "DIGITAL ENTERTAINMENT",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-digital-entertainment-gambling",
+      "ticker": "TH-DEG",
+      "name": "gambling",
+      "section": "gambling",
+      "sector": "DIGITAL ENTERTAINMENT",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-digital-entertainment-gaming",
+      "ticker": "TH-DEG2",
+      "name": "gaming",
+      "section": "gaming",
+      "sector": "DIGITAL ENTERTAINMENT",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-digital-entertainment-infrastructure",
+      "ticker": "TH-DEI",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "DIGITAL ENTERTAINMENT",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-digital-entertainment-music",
+      "ticker": "TH-DEM",
+      "name": "music",
+      "section": "music",
+      "sector": "DIGITAL ENTERTAINMENT",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-digital-entertainment-video",
+      "ticker": "TH-DEV",
+      "name": "video",
+      "section": "video",
+      "sector": "DIGITAL ENTERTAINMENT",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-digital-entertainment",
+      "ticker": "TH-DEA",
+      "name": "DIGITAL ENTERTAINMENT",
+      "section": "",
+      "sector": "DIGITAL ENTERTAINMENT",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-ads-and-media",
+      "ticker": "TH-ECAM",
+      "name": "ads & media",
+      "section": "ads & media",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-dtc",
+      "ticker": "TH-ECD",
+      "name": "dtc",
+      "section": "dtc",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-grocery",
+      "ticker": "TH-ECG",
+      "name": "grocery",
+      "section": "grocery",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-logistics",
+      "ticker": "TH-ECL",
+      "name": "logistics",
+      "section": "logistics",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-marketplaces",
+      "ticker": "TH-ECM",
+      "name": "marketplaces",
+      "section": "marketplaces",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-omnichannel",
+      "ticker": "TH-ECO",
+      "name": "omnichannel",
+      "section": "omnichannel",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-platforms",
+      "ticker": "TH-ECP",
+      "name": "platforms",
+      "section": "platforms",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-secondhand",
+      "ticker": "TH-ECS",
+      "name": "secondhand",
+      "section": "secondhand",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-e-commerce-social",
+      "ticker": "TH-ECS2",
+      "name": "social",
+      "section": "social",
+      "sector": "E-COMMERCE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-e-commerce",
+      "ticker": "TH-ECA",
+      "name": "E-COMMERCE",
+      "section": "",
+      "sector": "E-COMMERCE",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-education-technology-curriculum",
+      "ticker": "TH-ETC",
+      "name": "curriculum",
+      "section": "curriculum",
+      "sector": "EDUCATION TECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-education-technology-infrastructure",
+      "ticker": "TH-ETI",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "EDUCATION TECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-education-technology-platforms",
+      "ticker": "TH-ETP",
+      "name": "platforms",
+      "section": "platforms",
+      "sector": "EDUCATION TECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-education-technology-workforce",
+      "ticker": "TH-ETW",
+      "name": "workforce",
+      "section": "workforce",
+      "sector": "EDUCATION TECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-education-technology",
+      "ticker": "TH-ETA",
+      "name": "EDUCATION TECHNOLOGY",
+      "section": "",
+      "sector": "EDUCATION TECHNOLOGY",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-electric-vehicles-batteries",
+      "ticker": "TH-EVB",
+      "name": "batteries",
+      "section": "batteries",
+      "sector": "ELECTRIC VEHICLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-electric-vehicles-charging",
+      "ticker": "TH-EVC",
+      "name": "charging",
+      "section": "charging",
+      "sector": "ELECTRIC VEHICLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-electric-vehicles-chips",
+      "ticker": "TH-EVC2",
+      "name": "chips",
+      "section": "chips",
+      "sector": "ELECTRIC VEHICLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-electric-vehicles-fleets",
+      "ticker": "TH-EVF",
+      "name": "fleets",
+      "section": "fleets",
+      "sector": "ELECTRIC VEHICLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-electric-vehicles-manufacturers",
+      "ticker": "TH-EVM",
+      "name": "manufacturers",
+      "section": "manufacturers",
+      "sector": "ELECTRIC VEHICLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-electric-vehicles-self-driving",
+      "ticker": "TH-EVSD",
+      "name": "self-driving",
+      "section": "self-driving",
+      "sector": "ELECTRIC VEHICLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-electric-vehicles-suppliers",
+      "ticker": "TH-EVS",
+      "name": "suppliers",
+      "section": "suppliers",
+      "sector": "ELECTRIC VEHICLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-electric-vehicles",
+      "ticker": "TH-EVA",
+      "name": "ELECTRIC VEHICLES",
+      "section": "",
+      "sector": "ELECTRIC VEHICLES",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-batteries",
+      "ticker": "TH-ERB",
+      "name": "batteries",
+      "section": "batteries",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-biofuels",
+      "ticker": "TH-ERB2",
+      "name": "biofuels",
+      "section": "biofuels",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-geothermal",
+      "ticker": "TH-ERG",
+      "name": "geothermal",
+      "section": "geothermal",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-hydrogen",
+      "ticker": "TH-ERH",
+      "name": "hydrogen",
+      "section": "hydrogen",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-materials",
+      "ticker": "TH-ERM",
+      "name": "materials",
+      "section": "materials",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-smart-grid",
+      "ticker": "TH-ERSG",
+      "name": "smart grid",
+      "section": "smart grid",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-solar",
+      "ticker": "TH-ERS",
+      "name": "solar",
+      "section": "solar",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-utilities",
+      "ticker": "TH-ERU",
+      "name": "utilities",
+      "section": "utilities",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-renewable-wind",
+      "ticker": "TH-ERW",
+      "name": "wind",
+      "section": "wind",
+      "sector": "ENERGY RENEWABLE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-energy-renewable",
+      "ticker": "TH-ERA",
+      "name": "ENERGY RENEWABLE",
+      "section": "",
+      "sector": "ENERGY RENEWABLE",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-traditional-majors",
+      "ticker": "TH-ETM",
+      "name": "majors",
+      "section": "majors",
+      "sector": "ENERGY TRADITIONAL",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-traditional-nuclear",
+      "ticker": "TH-ETN",
+      "name": "nuclear",
+      "section": "nuclear",
+      "sector": "ENERGY TRADITIONAL",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-traditional-oil-production",
+      "ticker": "TH-ETOP",
+      "name": "oil production",
+      "section": "oil production",
+      "sector": "ENERGY TRADITIONAL",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-traditional-oil-refining",
+      "ticker": "TH-ETOR",
+      "name": "oil refining",
+      "section": "oil refining",
+      "sector": "ENERGY TRADITIONAL",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-traditional-oil-services",
+      "ticker": "TH-ETOS",
+      "name": "oil services",
+      "section": "oil services",
+      "sector": "ENERGY TRADITIONAL",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-traditional-thermal",
+      "ticker": "TH-ETT",
+      "name": "thermal",
+      "section": "thermal",
+      "sector": "ENERGY TRADITIONAL",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-energy-traditional-utilities",
+      "ticker": "TH-ETU",
+      "name": "utilities",
+      "section": "utilities",
+      "sector": "ENERGY TRADITIONAL",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-energy-traditional",
+      "ticker": "TH-ETA2",
+      "name": "ENERGY TRADITIONAL",
+      "section": "",
+      "sector": "ENERGY TRADITIONAL",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-environmental-sustainability-agriculture",
+      "ticker": "TH-ESA",
+      "name": "agriculture",
+      "section": "agriculture",
+      "sector": "ENVIRONMENTAL SUSTAINABILITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-environmental-sustainability-air-quality",
+      "ticker": "TH-ESAQ",
+      "name": "air quality",
+      "section": "air quality",
+      "sector": "ENVIRONMENTAL SUSTAINABILITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-environmental-sustainability-climate",
+      "ticker": "TH-ESC",
+      "name": "climate",
+      "section": "climate",
+      "sector": "ENVIRONMENTAL SUSTAINABILITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-environmental-sustainability-waste",
+      "ticker": "TH-ESW",
+      "name": "waste",
+      "section": "waste",
+      "sector": "ENVIRONMENTAL SUSTAINABILITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-environmental-sustainability-water",
+      "ticker": "TH-ESW2",
+      "name": "water",
+      "section": "water",
+      "sector": "ENVIRONMENTAL SUSTAINABILITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-environmental-sustainability",
+      "ticker": "TH-ESA2",
+      "name": "ENVIRONMENTAL SUSTAINABILITY",
+      "section": "",
+      "sector": "ENVIRONMENTAL SUSTAINABILITY",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-fintech-blockchain",
+      "ticker": "TH-FIBLO",
+      "name": "blockchain",
+      "section": "blockchain",
+      "sector": "FINTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-fintech-exchanges",
+      "ticker": "TH-FIEXC",
+      "name": "exchanges",
+      "section": "exchanges",
+      "sector": "FINTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-fintech-insurance",
+      "ticker": "TH-FIINS",
+      "name": "insurance",
+      "section": "insurance",
+      "sector": "FINTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-fintech-lending",
+      "ticker": "TH-FILEN",
+      "name": "lending",
+      "section": "lending",
+      "sector": "FINTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-fintech-neobanks",
+      "ticker": "TH-FINEO",
+      "name": "neobanks",
+      "section": "neobanks",
+      "sector": "FINTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-fintech-payments",
+      "ticker": "TH-FIPAY",
+      "name": "payments",
+      "section": "payments",
+      "sector": "FINTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-fintech-trading",
+      "ticker": "TH-FITRA",
+      "name": "trading",
+      "section": "trading",
+      "sector": "FINTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-fintech",
+      "ticker": "TH-FIALL",
+      "name": "FINTECH",
+      "section": "",
+      "sector": "FINTECH",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-data-centers",
+      "ticker": "TH-HDC",
+      "name": "data centers",
+      "section": "data centers",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-gaming",
+      "ticker": "TH-HAGAM",
+      "name": "gaming",
+      "section": "gaming",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-networking",
+      "ticker": "TH-HANET",
+      "name": "networking",
+      "section": "networking",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-next-gen",
+      "ticker": "TH-HNG",
+      "name": "next-gen",
+      "section": "next-gen",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-pcs-and-devices",
+      "ticker": "TH-HPD",
+      "name": "pcs & devices",
+      "section": "pcs & devices",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-printing",
+      "ticker": "TH-HAPRI",
+      "name": "printing",
+      "section": "printing",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-servers",
+      "ticker": "TH-HASER",
+      "name": "servers",
+      "section": "servers",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-storage",
+      "ticker": "TH-HASTO",
+      "name": "storage",
+      "section": "storage",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-hardware-telecom",
+      "ticker": "TH-HATEL",
+      "name": "telecom",
+      "section": "telecom",
+      "sector": "HARDWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-hardware",
+      "ticker": "TH-HAALL",
+      "name": "HARDWARE",
+      "section": "",
+      "sector": "HARDWARE",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-devices",
+      "ticker": "TH-HBD",
+      "name": "devices",
+      "section": "devices",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-diagnostics",
+      "ticker": "TH-HBD2",
+      "name": "diagnostics",
+      "section": "diagnostics",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-genomics",
+      "ticker": "TH-HBG",
+      "name": "genomics",
+      "section": "genomics",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-it-and-data",
+      "ticker": "TH-HBID",
+      "name": "it & data",
+      "section": "it & data",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-metabolic",
+      "ticker": "TH-HBM",
+      "name": "metabolic",
+      "section": "metabolic",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-next-gen",
+      "ticker": "TH-HBNG",
+      "name": "next-gen",
+      "section": "next-gen",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-oncology",
+      "ticker": "TH-HBO",
+      "name": "oncology",
+      "section": "oncology",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthcare-and-biotech-telemedicine",
+      "ticker": "TH-HBT",
+      "name": "telemedicine",
+      "section": "telemedicine",
+      "sector": "HEALTHCARE & BIOTECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-healthcare-and-biotech",
+      "ticker": "TH-HBA",
+      "name": "HEALTHCARE & BIOTECH",
+      "section": "",
+      "sector": "HEALTHCARE & BIOTECH",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthy-food-and-nutrition-alt-protein",
+      "ticker": "TH-HFNAP",
+      "name": "alt protein",
+      "section": "alt protein",
+      "sector": "HEALTHY FOOD & NUTRITION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthy-food-and-nutrition-meal-delivery",
+      "ticker": "TH-HFNMD",
+      "name": "meal delivery",
+      "section": "meal delivery",
+      "sector": "HEALTHY FOOD & NUTRITION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthy-food-and-nutrition-retailers",
+      "ticker": "TH-HFNR",
+      "name": "retailers",
+      "section": "retailers",
+      "sector": "HEALTHY FOOD & NUTRITION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-healthy-food-and-nutrition-supplements",
+      "ticker": "TH-HFNS",
+      "name": "supplements",
+      "section": "supplements",
+      "sector": "HEALTHY FOOD & NUTRITION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-healthy-food-and-nutrition",
+      "ticker": "TH-HFNA",
+      "name": "HEALTHY FOOD & NUTRITION",
+      "section": "",
+      "sector": "HEALTHY FOOD & NUTRITION",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-industrial-automation-3d-printing",
+      "ticker": "TH-IA3P",
+      "name": "3d printing",
+      "section": "3d printing",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-industrial-automation-automation",
+      "ticker": "TH-IAA",
+      "name": "automation",
+      "section": "automation",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-industrial-automation-iot",
+      "ticker": "TH-IAI",
+      "name": "iot",
+      "section": "iot",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-industrial-automation-logistics",
+      "ticker": "TH-IAL",
+      "name": "logistics",
+      "section": "logistics",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-industrial-automation-machine-vision",
+      "ticker": "TH-IAMV",
+      "name": "machine vision",
+      "section": "machine vision",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-industrial-automation-robotics",
+      "ticker": "TH-IAR",
+      "name": "robotics",
+      "section": "robotics",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-industrial-automation-software",
+      "ticker": "TH-IAS",
+      "name": "software",
+      "section": "software",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-industrial-automation",
+      "ticker": "TH-IAA2",
+      "name": "INDUSTRIAL AUTOMATION",
+      "section": "",
+      "sector": "INDUSTRIAL AUTOMATION",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-internet-of-things-edge-devices",
+      "ticker": "TH-ITED",
+      "name": "edge devices",
+      "section": "edge devices",
+      "sector": "INTERNET OF THINGS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-internet-of-things-enterprise",
+      "ticker": "TH-ITE",
+      "name": "enterprise",
+      "section": "enterprise",
+      "sector": "INTERNET OF THINGS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-internet-of-things-hardware",
+      "ticker": "TH-ITH",
+      "name": "hardware",
+      "section": "hardware",
+      "sector": "INTERNET OF THINGS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-internet-of-things-networking",
+      "ticker": "TH-ITN",
+      "name": "networking",
+      "section": "networking",
+      "sector": "INTERNET OF THINGS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-internet-of-things-security",
+      "ticker": "TH-ITS",
+      "name": "security",
+      "section": "security",
+      "sector": "INTERNET OF THINGS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-internet-of-things-software",
+      "ticker": "TH-ITS2",
+      "name": "software",
+      "section": "software",
+      "sector": "INTERNET OF THINGS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-internet-of-things",
+      "ticker": "TH-ITA",
+      "name": "INTERNET OF THINGS",
+      "section": "",
+      "sector": "INTERNET OF THINGS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-nanotechnology-electronics",
+      "ticker": "TH-NAELE",
+      "name": "electronics",
+      "section": "electronics",
+      "sector": "NANOTECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-nanotechnology-energy",
+      "ticker": "TH-NAENE",
+      "name": "energy",
+      "section": "energy",
+      "sector": "NANOTECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-nanotechnology-materials",
+      "ticker": "TH-NAMAT",
+      "name": "materials",
+      "section": "materials",
+      "sector": "NANOTECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-nanotechnology-medicine",
+      "ticker": "TH-NAMED",
+      "name": "medicine",
+      "section": "medicine",
+      "sector": "NANOTECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-nanotechnology-products",
+      "ticker": "TH-NAPRO",
+      "name": "products",
+      "section": "products",
+      "sector": "NANOTECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-nanotechnology-research-tools",
+      "ticker": "TH-NRT",
+      "name": "research tools",
+      "section": "research tools",
+      "sector": "NANOTECHNOLOGY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-nanotechnology",
+      "ticker": "TH-NAALL",
+      "name": "NANOTECHNOLOGY",
+      "section": "",
+      "sector": "NANOTECHNOLOGY",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-quantum-computing-applications",
+      "ticker": "TH-QCA",
+      "name": "applications",
+      "section": "applications",
+      "sector": "QUANTUM COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-quantum-computing-cloud",
+      "ticker": "TH-QCC",
+      "name": "cloud",
+      "section": "cloud",
+      "sector": "QUANTUM COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-quantum-computing-enabling-tech",
+      "ticker": "TH-QCET",
+      "name": "enabling tech",
+      "section": "enabling tech",
+      "sector": "QUANTUM COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-quantum-computing-hardware",
+      "ticker": "TH-QCH",
+      "name": "hardware",
+      "section": "hardware",
+      "sector": "QUANTUM COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-quantum-computing-networking",
+      "ticker": "TH-QCN",
+      "name": "networking",
+      "section": "networking",
+      "sector": "QUANTUM COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-quantum-computing-software",
+      "ticker": "TH-QCS",
+      "name": "software",
+      "section": "software",
+      "sector": "QUANTUM COMPUTING",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-quantum-computing",
+      "ticker": "TH-QCA2",
+      "name": "QUANTUM COMPUTING",
+      "section": "",
+      "sector": "QUANTUM COMPUTING",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-real-estate-and-reits-healthcare",
+      "ticker": "TH-RERH",
+      "name": "healthcare",
+      "section": "healthcare",
+      "sector": "REAL ESTATE & REITS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-real-estate-and-reits-housing",
+      "ticker": "TH-RERH2",
+      "name": "housing",
+      "section": "housing",
+      "sector": "REAL ESTATE & REITS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-real-estate-and-reits-it-and-telecom",
+      "ticker": "TH-RERIT",
+      "name": "it & telecom",
+      "section": "it & telecom",
+      "sector": "REAL ESTATE & REITS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-real-estate-and-reits-office",
+      "ticker": "TH-RERO",
+      "name": "office",
+      "section": "office",
+      "sector": "REAL ESTATE & REITS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-real-estate-and-reits-retail",
+      "ticker": "TH-RERR",
+      "name": "retail",
+      "section": "retail",
+      "sector": "REAL ESTATE & REITS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-real-estate-and-reits-tourism",
+      "ticker": "TH-RERT",
+      "name": "tourism",
+      "section": "tourism",
+      "sector": "REAL ESTATE & REITS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-real-estate-and-reits-warehousing",
+      "ticker": "TH-RERW",
+      "name": "warehousing",
+      "section": "warehousing",
+      "sector": "REAL ESTATE & REITS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-real-estate-and-reits",
+      "ticker": "TH-RERA",
+      "name": "REAL ESTATE & REITS",
+      "section": "",
+      "sector": "REAL ESTATE & REITS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-robotics-automation",
+      "ticker": "TH-ROAUT",
+      "name": "automation",
+      "section": "automation",
+      "sector": "ROBOTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-robotics-av-and-mobility",
+      "ticker": "TH-RAM",
+      "name": "av & mobility",
+      "section": "av & mobility",
+      "sector": "ROBOTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-robotics-consumer",
+      "ticker": "TH-ROCON",
+      "name": "consumer",
+      "section": "consumer",
+      "sector": "ROBOTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-robotics-logistics",
+      "ticker": "TH-ROLOG",
+      "name": "logistics",
+      "section": "logistics",
+      "sector": "ROBOTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-robotics-machine-vision",
+      "ticker": "TH-RMV",
+      "name": "machine vision",
+      "section": "machine vision",
+      "sector": "ROBOTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-robotics-medical",
+      "ticker": "TH-ROMED",
+      "name": "medical",
+      "section": "medical",
+      "sector": "ROBOTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-robotics",
+      "ticker": "TH-ROALL",
+      "name": "ROBOTICS",
+      "section": "",
+      "sector": "ROBOTICS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-analog",
+      "ticker": "TH-SEANA",
+      "name": "analog",
+      "section": "analog",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-compute",
+      "ticker": "TH-SECOM",
+      "name": "compute",
+      "section": "compute",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-design-tools",
+      "ticker": "TH-SDT",
+      "name": "design tools",
+      "section": "design tools",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-foundries",
+      "ticker": "TH-SEFOU",
+      "name": "foundries",
+      "section": "foundries",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-lithography",
+      "ticker": "TH-SELIT",
+      "name": "lithography",
+      "section": "lithography",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-memory",
+      "ticker": "TH-SEMEM",
+      "name": "memory",
+      "section": "memory",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-next-gen",
+      "ticker": "TH-SNG",
+      "name": "next-gen",
+      "section": "next-gen",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-packaging",
+      "ticker": "TH-SEPAC",
+      "name": "packaging",
+      "section": "packaging",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-semiconductors-wireless",
+      "ticker": "TH-SEWIR",
+      "name": "wireless",
+      "section": "wireless",
+      "sector": "SEMICONDUCTORS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-semiconductors",
+      "ticker": "TH-SEALL",
+      "name": "SEMICONDUCTORS",
+      "section": "",
+      "sector": "SEMICONDUCTORS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-smart-home-automation",
+      "ticker": "TH-SHA",
+      "name": "automation",
+      "section": "automation",
+      "sector": "SMART HOME",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-smart-home-devices",
+      "ticker": "TH-SHD",
+      "name": "devices",
+      "section": "devices",
+      "sector": "SMART HOME",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-smart-home-energy",
+      "ticker": "TH-SHE",
+      "name": "energy",
+      "section": "energy",
+      "sector": "SMART HOME",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-smart-home-networking",
+      "ticker": "TH-SHN",
+      "name": "networking",
+      "section": "networking",
+      "sector": "SMART HOME",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-smart-home-security",
+      "ticker": "TH-SHS",
+      "name": "security",
+      "section": "security",
+      "sector": "SMART HOME",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-smart-home-voice-and-ai",
+      "ticker": "TH-SHVA",
+      "name": "voice & ai",
+      "section": "voice & ai",
+      "sector": "SMART HOME",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-smart-home",
+      "ticker": "TH-SHA2",
+      "name": "SMART HOME",
+      "section": "",
+      "sector": "SMART HOME",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-social-media-advertising",
+      "ticker": "TH-SMA",
+      "name": "advertising",
+      "section": "advertising",
+      "sector": "SOCIAL MEDIA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-social-media-gaming",
+      "ticker": "TH-SMG",
+      "name": "gaming",
+      "section": "gaming",
+      "sector": "SOCIAL MEDIA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-social-media-networks",
+      "ticker": "TH-SMN",
+      "name": "networks",
+      "section": "networks",
+      "sector": "SOCIAL MEDIA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-social-media-niche",
+      "ticker": "TH-SMN2",
+      "name": "niche",
+      "section": "niche",
+      "sector": "SOCIAL MEDIA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-social-media-visual-content",
+      "ticker": "TH-SMVC",
+      "name": "visual content",
+      "section": "visual content",
+      "sector": "SOCIAL MEDIA",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-social-media",
+      "ticker": "TH-SMA2",
+      "name": "SOCIAL MEDIA",
+      "section": "",
+      "sector": "SOCIAL MEDIA",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-collaboration",
+      "ticker": "TH-SOCOL",
+      "name": "collaboration",
+      "section": "collaboration",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-crm",
+      "ticker": "TH-SOCRM",
+      "name": "crm",
+      "section": "crm",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-data-analytics",
+      "ticker": "TH-SDA",
+      "name": "data analytics",
+      "section": "data analytics",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-design",
+      "ticker": "TH-SODES",
+      "name": "design",
+      "section": "design",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-devops",
+      "ticker": "TH-SODEV",
+      "name": "devops",
+      "section": "devops",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-e-commerce",
+      "ticker": "TH-SEC",
+      "name": "e-commerce",
+      "section": "e-commerce",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-enterprise",
+      "ticker": "TH-SOENT",
+      "name": "enterprise",
+      "section": "enterprise",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-gaming",
+      "ticker": "TH-SOGAM",
+      "name": "gaming",
+      "section": "gaming",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-h-saas",
+      "ticker": "TH-SHS2",
+      "name": "h-saas",
+      "section": "h-saas",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-os",
+      "ticker": "TH-SOOS",
+      "name": "os",
+      "section": "os",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-security",
+      "ticker": "TH-SOSEC",
+      "name": "security",
+      "section": "security",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-software-v-saas",
+      "ticker": "TH-SVS",
+      "name": "v-saas",
+      "section": "v-saas",
+      "sector": "SOFTWARE",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-software",
+      "ticker": "TH-SOALL",
+      "name": "SOFTWARE",
+      "section": "",
+      "sector": "SOFTWARE",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-space-tech-data-analytics",
+      "ticker": "TH-STDA",
+      "name": "data analytics",
+      "section": "data analytics",
+      "sector": "SPACE TECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-space-tech-defense",
+      "ticker": "TH-STD",
+      "name": "defense",
+      "section": "defense",
+      "sector": "SPACE TECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-space-tech-infrastructure",
+      "ticker": "TH-STI",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "SPACE TECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-space-tech-launch",
+      "ticker": "TH-STL",
+      "name": "launch",
+      "section": "launch",
+      "sector": "SPACE TECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-space-tech-satellites",
+      "ticker": "TH-STS",
+      "name": "satellites",
+      "section": "satellites",
+      "sector": "SPACE TECH",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-space-tech",
+      "ticker": "TH-STA",
+      "name": "SPACE TECH",
+      "section": "",
+      "sector": "SPACE TECH",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-telecommunications-5g",
+      "ticker": "TH-TE5G",
+      "name": "5g",
+      "section": "5g",
+      "sector": "TELECOMMUNICATIONS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-telecommunications-cloud-and-edge",
+      "ticker": "TH-TCE",
+      "name": "cloud & edge",
+      "section": "cloud & edge",
+      "sector": "TELECOMMUNICATIONS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-telecommunications-infrastructure",
+      "ticker": "TH-TEINF",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "TELECOMMUNICATIONS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-telecommunications-satcom",
+      "ticker": "TH-TESAT",
+      "name": "satcom",
+      "section": "satcom",
+      "sector": "TELECOMMUNICATIONS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-telecommunications-wireless",
+      "ticker": "TH-TEWIR",
+      "name": "wireless",
+      "section": "wireless",
+      "sector": "TELECOMMUNICATIONS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-telecommunications",
+      "ticker": "TH-TEALL",
+      "name": "TELECOMMUNICATIONS",
+      "section": "",
+      "sector": "TELECOMMUNICATIONS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-transportation-and-logistics-air-cargo",
+      "ticker": "TH-TLAC",
+      "name": "air cargo",
+      "section": "air cargo",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-transportation-and-logistics-air-travel",
+      "ticker": "TH-TLAT",
+      "name": "air travel",
+      "section": "air travel",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-transportation-and-logistics-infrastructure",
+      "ticker": "TH-TLI",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-transportation-and-logistics-maritime",
+      "ticker": "TH-TLM",
+      "name": "maritime",
+      "section": "maritime",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-transportation-and-logistics-next-gen",
+      "ticker": "TH-TLNG",
+      "name": "next-gen",
+      "section": "next-gen",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-transportation-and-logistics-rail",
+      "ticker": "TH-TLR",
+      "name": "rail",
+      "section": "rail",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-transportation-and-logistics-trucking",
+      "ticker": "TH-TLT",
+      "name": "trucking",
+      "section": "trucking",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-transportation-and-logistics",
+      "ticker": "TH-TLA",
+      "name": "TRANSPORTATION & LOGISTICS",
+      "section": "",
+      "sector": "TRANSPORTATION & LOGISTICS",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-virtual-and-augmented-reality-applications",
+      "ticker": "TH-VARA",
+      "name": "applications",
+      "section": "applications",
+      "sector": "VIRTUAL & AUGMENTED REALITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-virtual-and-augmented-reality-enterprise",
+      "ticker": "TH-VARE",
+      "name": "enterprise",
+      "section": "enterprise",
+      "sector": "VIRTUAL & AUGMENTED REALITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-virtual-and-augmented-reality-hardware",
+      "ticker": "TH-VARH",
+      "name": "hardware",
+      "section": "hardware",
+      "sector": "VIRTUAL & AUGMENTED REALITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-virtual-and-augmented-reality-infrastructure",
+      "ticker": "TH-VARI",
+      "name": "infrastructure",
+      "section": "infrastructure",
+      "sector": "VIRTUAL & AUGMENTED REALITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-virtual-and-augmented-reality-software",
+      "ticker": "TH-VARS",
+      "name": "software",
+      "section": "software",
+      "sector": "VIRTUAL & AUGMENTED REALITY",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-virtual-and-augmented-reality",
+      "ticker": "TH-VARA2",
+      "name": "VIRTUAL & AUGMENTED REALITY",
+      "section": "",
+      "sector": "VIRTUAL & AUGMENTED REALITY",
+      "aggregate": true,
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-wearables-immersive",
+      "ticker": "TH-WEIMM",
+      "name": "immersive",
+      "section": "immersive",
+      "sector": "WEARABLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-wearables-medical",
+      "ticker": "TH-WEMED",
+      "name": "medical",
+      "section": "medical",
+      "sector": "WEARABLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-wearables-smartwatches",
+      "ticker": "TH-WESMA",
+      "name": "smartwatches",
+      "section": "smartwatches",
+      "sector": "WEARABLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-wearables-software",
+      "ticker": "TH-WESOF",
+      "name": "software",
+      "section": "software",
+      "sector": "WEARABLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-wearables-sport",
+      "ticker": "TH-WESPO",
+      "name": "sport",
+      "section": "sport",
+      "sector": "WEARABLES",
+      "dataset": "themes"
+    },
+    {
+      "id": "theme-all-wearables",
+      "ticker": "TH-WEALL",
+      "name": "WEARABLES",
+      "section": "",
+      "sector": "WEARABLES",
+      "aggregate": true,
+      "dataset": "themes"
+    }
+  ]
+}

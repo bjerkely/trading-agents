@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trading-agents"
+version = "0.1.0"
+description = "Self-hosted multiuser stock research viewer: industry dashboards, watchlists, screener and charts"
+requires-python = ">=3.11"
+dependencies = [
+    "websockets>=14",       # optional live-stream module; disabled by default
+]
+
+[project.scripts]
+trading-agents = "viewer.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["viewer*", "replica*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
